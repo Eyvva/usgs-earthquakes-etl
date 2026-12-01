@@ -1,0 +1,17 @@
+# Секреты
+.env
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Данные и логи
+data/
+logs/
+
+# ОС и IDE
+.DS_Store
+.idea/
+.vscode/
