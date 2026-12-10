@@ -1,0 +1,267 @@
+{
+  "uid": "usgs-daily",
+  "title": "Каталог землетрясений USGS",
+  "schemaVersion": 40,
+  "timezone": "utc",
+  "timepicker": {
+    "hidden": true
+  },
+  "templating": {
+    "list": [
+      {
+        "type": "query",
+        "name": "region",
+        "label": "Регион",
+        "query": "SELECT DISTINCT region FROM mart.daily_region ORDER BY region",
+        "definition": "SELECT DISTINCT region FROM mart.daily_region ORDER BY region",
+        "datasource": {
+          "type": "postgres",
+          "uid": "seismic-db"
+        },
+        "refresh": 1,
+        "multi": true,
+        "includeAll": true,
+        "current": {
+          "text": "All",
+          "value": "$__all"
+        },
+        "options": []
+      }
+    ]
+  },
+  "panels": [
+    {
+      "id": 1,
+      "title": "Всего событий, шт.",
+      "type": "stat",
+      "datasource": {
+        "type": "postgres",
+        "uid": "seismic-db"
+      },
+      "description": "Количество активных событий в выбранных регионах.",
+      "gridPos": {
+        "x": 0,
+        "y": 0,
+        "w": 8,
+        "h": 5
+      },
+      "targets": [
+        {
+          "refId": "A",
+          "datasource": {
+            "type": "postgres",
+            "uid": "seismic-db"
+          },
+          "format": "table",
+          "rawQuery": true,
+          "rawSql": "SELECT coalesce(sum(events),0)::bigint AS \"События\" FROM mart.daily_region WHERE region = ANY(ARRAY[${region:sqlstring}]::text[])"
+        }
+      ],
+      "fieldConfig": {
+        "defaults": {
+          "decimals": 0,
+          "color": {
+            "mode": "fixed",
+            "fixedColor": "blue"
+          }
+        },
+        "overrides": []
+      },
+      "options": {
+        "graphMode": "none",
+        "colorMode": "value",
+        "reduceOptions": {
+          "calcs": [
+            "lastNotNull"
+          ],
+          "fields": "",
+          "values": false
+        }
+      }
+    },
+    {
+      "id": 2,
+      "title": "Средняя магнитуда, M",
+      "type": "stat",
+      "datasource": {
+        "type": "postgres",
+        "uid": "seismic-db"
+      },
+      "description": "Сумма магнитуд всех событий, делённая на число событий.",
+      "gridPos": {
+        "x": 8,
+        "y": 0,
+        "w": 8,
+        "h": 5
+      },
+      "targets": [
+        {
+          "refId": "A",
+          "datasource": {
+            "type": "postgres",
+            "uid": "seismic-db"
+          },
+          "format": "table",
+          "rawQuery": true,
+          "rawSql": "SELECT sum(magnitude_sum)/nullif(sum(events),0) AS \"Магнитуда\" FROM mart.daily_region WHERE region = ANY(ARRAY[${region:sqlstring}]::text[])"
+        }
+      ],
+      "fieldConfig": {
+        "defaults": {
+          "decimals": 2,
+          "color": {
+            "mode": "fixed",
+            "fixedColor": "blue"
+          }
+        },
+        "overrides": []
+      },
+      "options": {
+        "graphMode": "none",
+        "colorMode": "value",
+        "reduceOptions": {
+          "calcs": [
+            "lastNotNull"
+          ],
+          "fields": "",
+          "values": false
+        }
+      }
+    },
+    {
+      "id": 3,
+      "title": "Наибольшая магнитуда, M",
+      "type": "stat",
+      "datasource": {
+        "type": "postgres",
+        "uid": "seismic-db"
+      },
+      "description": "Максимальная магнитуда среди выбранных событий.",
+      "gridPos": {
+        "x": 16,
+        "y": 0,
+        "w": 8,
+        "h": 5
+      },
+      "targets": [
+        {
+          "refId": "A",
+          "datasource": {
+            "type": "postgres",
+            "uid": "seismic-db"
+          },
+          "format": "table",
+          "rawQuery": true,
+          "rawSql": "SELECT max(peak_magnitude) AS \"Максимум\" FROM mart.daily_region WHERE region = ANY(ARRAY[${region:sqlstring}]::text[])"
+        }
+      ],
+      "fieldConfig": {
+        "defaults": {
+          "decimals": 2,
+          "color": {
+            "mode": "fixed",
+            "fixedColor": "blue"
+          }
+        },
+        "overrides": []
+      },
+      "options": {
+        "graphMode": "none",
+        "colorMode": "value",
+        "reduceOptions": {
+          "calcs": [
+            "lastNotNull"
+          ],
+          "fields": "",
+          "values": false
+        }
+      }
+    },
+    {
+      "id": 4,
+      "title": "События по наблюдаемым суткам UTC, шт.",
+      "type": "barchart",
+      "datasource": {
+        "type": "postgres",
+        "uid": "seismic-db"
+      },
+      "description": "Только даты с активными событиями в выборке.",
+      "gridPos": {
+        "x": 0,
+        "y": 5,
+        "w": 14,
+        "h": 10
+      },
+      "targets": [
+        {
+          "refId": "A",
+          "datasource": {
+            "type": "postgres",
+            "uid": "seismic-db"
+          },
+          "format": "table",
+          "rawQuery": true,
+          "rawSql": "SELECT event_day::text AS \"Дата UTC\", sum(events)::bigint AS \"События\" FROM mart.daily_region WHERE region = ANY(ARRAY[${region:sqlstring}]::text[]) GROUP BY event_day ORDER BY event_day"
+        }
+      ],
+      "fieldConfig": {
+        "defaults": {
+          "decimals": 0,
+          "color": {
+            "mode": "fixed",
+            "fixedColor": "blue"
+          }
+        },
+        "overrides": []
+      },
+      "options": {
+        "orientation": "vertical",
+        "showValue": "always",
+        "legend": {
+          "showLegend": false
+        }
+      }
+    },
+    {
+      "id": 5,
+      "title": "Регионы по числу событий · первые 10",
+      "type": "table",
+      "datasource": {
+        "type": "postgres",
+        "uid": "seismic-db"
+      },
+      "description": "При равенстве числа событий порядок алфавитный.",
+      "gridPos": {
+        "x": 14,
+        "y": 5,
+        "w": 10,
+        "h": 10
+      },
+      "targets": [
+        {
+          "refId": "A",
+          "datasource": {
+            "type": "postgres",
+            "uid": "seismic-db"
+          },
+          "format": "table",
+          "rawQuery": true,
+          "rawSql": "SELECT region AS \"Регион\", sum(events)::bigint AS \"События, шт.\", round(sum(magnitude_sum)/sum(events),2) AS \"Средняя M\" FROM mart.daily_region WHERE region = ANY(ARRAY[${region:sqlstring}]::text[]) GROUP BY region ORDER BY sum(events) DESC, region LIMIT 10"
+        }
+      ],
+      "fieldConfig": {
+        "defaults": {
+          "decimals": null,
+          "color": {
+            "mode": "fixed",
+            "fixedColor": "blue"
+          }
+        },
+        "overrides": []
+      },
+      "options": {
+        "showHeader": true
+      }
+    }
+  ]
+}

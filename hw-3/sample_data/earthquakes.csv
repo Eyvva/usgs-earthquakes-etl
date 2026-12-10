@@ -1,0 +1,362 @@
+event_id,event_day,region,magnitude,is_deleted
+aka2026tkmsuy,2026-10-01,Alaska,3.00,f
+aka2026tkmymd,2026-10-01,Alaska,3.40,f
+aka2026tkrbzm,2026-10-01,Alaska,2.60,f
+aka2026tkxuyg,2026-10-01,Alaska,2.50,f
+aka2026tkytvy,2026-10-01,Alaska,2.60,f
+aka2026tlapkt,2026-10-01,Alaska,3.20,f
+aka2026tlelut,2026-10-01,Alaska,2.90,f
+aka2026tlezlc,2026-10-01,Alaska,2.80,f
+aka2026tlisgm,2026-10-01,Alaska,2.60,f
+aka2026tlkkpe,2026-10-01,Alaska,3.00,f
+aka2026tlsylt,2026-10-01,Alaska,2.60,f
+aka2026tmpuam,2026-10-02,Alaska,2.70,f
+aka2026tmvtvv,2026-10-02,Alaska,2.60,f
+aka2026tnfazg,2026-10-02,Alaska,2.50,f
+aka2026tnmepl,2026-10-02,Alaska,2.80,f
+aka2026tnrtfq,2026-10-02,Alaska,2.50,f
+aka2026togcwt,2026-10-03,Alaska,2.70,f
+aka2026tojacd,2026-10-03,Alaska,2.60,f
+aka2026tojqlv,2026-10-03,Alaska,3.20,f
+aka2026toserr,2026-10-03,Alaska,3.20,f
+aka2026tovrjx,2026-10-03,Alaska,2.60,f
+aka2026toxseh,2026-10-03,Alaska,2.50,f
+aka2026tpgsir,2026-10-03,Alaska,2.90,f
+aka2026tpogqq,2026-10-03,Alaska,2.70,f
+aka2026tponmw,2026-10-03,Alaska,2.80,f
+aka2026tprqrm,2026-10-03,Alaska,3.10,f
+aka2026tpuyyy,2026-10-04,Alaska,2.60,f
+aka2026tpxirh,2026-10-04,Alaska,2.80,f
+aka2026tpxzfg,2026-10-04,Alaska,3.50,f
+aka2026tpyicf,2026-10-04,Alaska,2.50,f
+aka2026tqdcgd,2026-10-04,Alaska,2.60,f
+aka2026tqgjax,2026-10-04,Alaska,2.50,f
+aka2026tqkghz,2026-10-04,Alaska,2.50,f
+aka2026tqmmzk,2026-10-04,Alaska,2.80,f
+aka2026tqnacj,2026-10-04,Alaska,2.70,f
+aka2026tqtplt,2026-10-04,Alaska,3.40,f
+aka2026tquwqe,2026-10-04,Alaska,2.60,f
+aka2026tqvifo,2026-10-04,Alaska,3.40,f
+aka2026tqyehr,2026-10-04,Alaska,2.70,f
+aka2026trbbuc,2026-10-04,Alaska,3.00,f
+aka2026trcpru,2026-10-04,Alaska,2.60,f
+aka2026trfoor,2026-10-04,Alaska,2.60,f
+aka2026trkohw,2026-10-04,Alaska,2.80,f
+aka2026xsydxd,2026-12-01,Alaska,3.50,f
+aka2026xsysul,2026-12-01,Alaska,3.90,f
+aka2026xtamlf,2026-12-01,Alaska,4.30,f
+aka2026xtatyb,2026-12-01,Alaska,4.00,f
+aka2026xtbpoz,2026-12-01,Alaska,4.00,f
+aka2026xtcirg,2026-12-01,Alaska,2.90,f
+aka2026xtcoyl,2026-12-01,Alaska,3.50,f
+aka2026xtdedb,2026-12-01,Alaska,2.60,f
+aka2026xthdpn,2026-12-01,Alaska,4.00,f
+aka2026xtidxk,2026-12-01,Alaska,2.90,f
+aka2026xtivxp,2026-12-01,Alaska,4.00,f
+aka2026xtjdst,2026-12-01,Alaska,3.90,f
+aka2026xtlygd,2026-12-01,Alaska,2.70,f
+aka2026xtntxy,2026-12-01,Alaska,3.50,f
+aka2026xtofdy,2026-12-01,Alaska,3.60,f
+aka2026xtpmyd,2026-12-01,Alaska,3.70,f
+aka2026xtqxug,2026-12-01,Alaska,2.50,f
+aka2026xttlxt,2026-12-01,Alaska,2.60,f
+aka2026xtvolz,2026-12-01,Alaska,2.50,f
+aka2026xtvxcn,2026-12-01,Alaska,3.70,f
+aka2026xtxzat,2026-12-01,Alaska,4.10,f
+aka2026xuaush,2026-12-01,Alaska,3.90,f
+aka2026xubcdj,2026-12-01,Alaska,3.70,f
+aka2026xucgdc,2026-12-01,Alaska,3.20,f
+aka2026xuczqi,2026-12-01,Alaska,3.90,f
+aka2026xuewnw,2026-12-01,Alaska,2.70,f
+aka2026xugxgb,2026-12-01,Alaska,4.00,f
+aka2026xuhrvv,2026-12-01,Alaska,3.90,f
+aka2026xumppi,2026-12-01,Alaska,3.30,f
+ci41341279,2026-10-01,CA,3.08,f
+ci41342975,2026-10-04,MX,2.70,f
+ci41584152,2026-12-01,CA,3.64,f
+ci41584216,2026-12-01,CA,2.72,f
+hv75046687,2026-10-01,Hawaii,2.55,f
+hv75046747,2026-10-01,Hawaii,3.41,f
+hv75046927,2026-10-01,Hawaii,2.55,f
+hv75048472,2026-10-02,Hawaii,3.49,f
+hv75049762,2026-10-04,Hawaii,2.54,f
+nc75442791,2026-10-02,CA,3.27,f
+nc75443306,2026-10-03,CA,2.87,f
+nc75444416,2026-10-04,CA,2.55,f
+nc75472231,2026-12-01,CA,2.70,f
+nn00925155,2026-10-02,Nevada,2.97,f
+nn00925220,2026-10-03,Nevada,3.25,f
+nn00925269,2026-10-04,Nevada,2.60,f
+nn00927724,2026-12-01,Nevada,3.48,f
+nn00927725,2026-12-01,Nevada,3.04,f
+pr2026274000,2026-10-01,U.S. Virgin Islands,3.50,f
+pr2026275000,2026-10-02,Dominican Republic,2.96,f
+pr2026276000,2026-10-03,Puerto Rico,3.85,f
+pr2026276001,2026-10-03,Dominican Republic,3.71,f
+pr2026277001,2026-10-04,Dominican Republic,3.99,f
+pr2026335000,2026-12-01,Dominican Republic,4.22,f
+pr71535278,2026-10-01,Puerto Rico,2.78,f
+pr71535328,2026-10-02,Dominican Republic,3.13,f
+pr71535348,2026-10-02,Dominican Republic,3.28,f
+pr71535448,2026-10-03,Puerto Rico,3.41,f
+pr71535478,2026-10-03,U.S. Virgin Islands,2.99,f
+pr71535513,2026-10-03,Puerto Rico,2.90,f
+pr71535538,2026-10-03,U.S. Virgin Islands,3.26,f
+pr71535613,2026-10-04,U.S. Virgin Islands,3.33,f
+pr71535638,2026-10-04,U.S. Virgin Islands,3.25,f
+pr71535643,2026-10-04,Puerto Rico,2.51,f
+pr71535683,2026-10-04,U.S. Virgin Islands,3.38,f
+pr71535688,2026-10-04,U.S. Virgin Islands,3.01,f
+pr71540523,2026-12-01,Puerto Rico,3.11,f
+pr71540588,2026-12-01,U.S. Virgin Islands,2.81,f
+tx2026tiooka,2026-10-01,New Mexico,3.10,f
+tx2026tjshuj,2026-10-02,Texas,2.70,f
+tx2026tkhqaz,2026-10-02,Texas,2.60,f
+tx2026tmkahp,2026-10-03,New Mexico,2.50,f
+tx2026xpqmav,2026-12-01,Texas,3.30,f
+tx2026xpqqbu,2026-12-01,Texas,3.20,f
+tx2026xptflz,2026-12-01,Texas,2.80,f
+tx2026xqaubj,2026-12-01,New Mexico,2.80,f
+tx2026xqjqjd,2026-12-01,Texas,3.20,f
+us6000demo1,2026-10-02,Indonesia,4.60,t
+us6000tynp,2026-10-01,North Atlantic Ocean,4.60,f
+us6000tynt,2026-10-01,West Chile Rise,4.50,f
+us6000tyny,2026-10-01,Afghanistan,5.00,f
+us6000typ0,2026-10-01,Indonesia,4.60,f
+us6000typ5,2026-10-01,Indonesia,4.50,f
+us6000typ7,2026-10-01,Fiji region,4.40,f
+us6000typy,2026-10-01,Tonga,4.20,f
+us6000tyq7,2026-10-01,Philippines,5.30,f
+us6000tyqf,2026-10-01,Philippines,4.20,f
+us6000tyqw,2026-10-01,Mexico,4.10,f
+us6000tyqx,2026-10-01,northern Mid-Atlantic Ridge,4.60,f
+us6000tyqy,2026-10-01,Kyrgyzstan,4.10,f
+us6000tyr4,2026-10-01,Tonga,4.90,f
+us6000tysi,2026-10-01,northern Mid-Atlantic Ridge,4.70,f
+us6000tysk,2026-10-01,Azerbaijan,4.50,f
+us6000tytg,2026-10-01,Japan,5.20,f
+us6000tytv,2026-10-01,Russia,4.30,f
+us6000tytw,2026-10-01,Greece,4.30,f
+us6000tyu2,2026-10-01,Indonesia,4.40,f
+us6000tyu6,2026-10-01,west of the Galapagos Islands,4.60,f
+us6000tyua,2026-10-01,Indonesia,5.00,f
+us6000tyuf,2026-10-01,Alaska,4.30,f
+us6000tyug,2026-10-01,Philippines,4.40,f
+us6000tyvs,2026-10-01,Afghanistan,4.10,f
+us6000tyw4,2026-10-01,Indonesia,4.30,f
+us6000tyw6,2026-10-01,Japan,5.10,f
+us6000tyw9,2026-10-01,Indonesia,4.60,f
+us6000tywh,2026-10-01,Tonga,4.20,f
+us6000tywu,2026-10-01,Solomon Islands,5.10,f
+us6000tyx0,2026-10-01,Solomon Islands,4.90,f
+us6000tyxk,2026-10-01,Japan,4.00,f
+us6000tyzg,2026-10-02,Papua New Guinea,4.90,f
+us6000tyzi,2026-10-02,south of the Fiji Islands,4.80,f
+us6000tyzl,2026-10-02,Solomon Islands,5.10,f
+us6000tyzt,2026-10-02,Indonesia,4.80,f
+us6000tyzx,2026-10-02,Mexico,4.80,f
+us6000tyzy,2026-10-02,Indonesia,4.60,f
+us6000tz0x,2026-10-02,Papua New Guinea,5.00,f
+us6000tz0z,2026-10-02,Guatemala,4.20,f
+us6000tz17,2026-10-02,Alaska,3.80,f
+us6000tz1c,2026-10-02,New Zealand,4.50,f
+us6000tz1q,2026-10-02,Philippines,4.80,f
+us6000tz1r,2026-10-02,Greece,4.50,f
+us6000tz1y,2026-10-02,Australia,4.70,f
+us6000tz20,2026-10-02,Russia,4.60,f
+us6000tz5h,2026-10-02,Venezuela,5.00,f
+us6000tz62,2026-10-02,Russia,5.70,f
+us6000tz6z,2026-10-02,Burma (Myanmar),4.50,f
+us6000tz75,2026-10-02,Chile,4.30,f
+us6000tz7b,2026-10-02,Russia,5.00,f
+us6000tz7t,2026-10-02,Kermadec Islands region,4.40,f
+us6000tz8a,2026-10-02,Russia,4.90,f
+us6000tz8b,2026-10-02,Papua New Guinea,4.60,f
+us6000tz8c,2026-10-02,Russia,4.90,f
+us6000tz8f,2026-10-02,Japan,4.50,f
+us6000tz8g,2026-10-02,Russia,4.60,f
+us6000tz8l,2026-10-02,Russia,5.00,f
+us6000tz8q,2026-10-02,Russia,4.40,f
+us6000tz8s,2026-10-02,Russia,4.60,f
+us6000tz9s,2026-10-02,Russia,4.70,f
+us6000tz9t,2026-10-02,Russia,4.60,f
+us6000tz9v,2026-10-03,Russia,4.70,f
+us6000tz9w,2026-10-03,Japan,4.50,f
+us6000tz9z,2026-10-03,Russia,4.50,f
+us6000tza4,2026-10-03,Alaska,4.10,f
+us6000tzaj,2026-10-02,Australia,3.20,f
+us6000tzal,2026-10-03,Russia,5.10,f
+us6000tzam,2026-10-03,Russia,4.50,f
+us6000tzax,2026-10-03,India,4.10,f
+us6000tzb5,2026-10-03,Japan,4.80,f
+us6000tzbe,2026-10-03,Alaska,3.00,f
+us6000tzbr,2026-10-03,Nicaragua,4.40,f
+us6000tzbz,2026-10-03,Russia,4.30,f
+us6000tzc4,2026-10-03,Russia,4.50,f
+us6000tzc5,2026-10-03,Papua New Guinea,4.40,f
+us6000tzcm,2026-10-03,Kermadec Islands region,4.30,f
+us6000tzcv,2026-10-03,Indonesia,4.30,f
+us6000tzd5,2026-10-02,Russia,4.60,f
+us6000tzda,2026-10-03,Alaska,4.10,f
+us6000tzdj,2026-10-03,Papua New Guinea,4.60,f
+us6000tzdp,2026-10-03,Burma (Myanmar),4.80,f
+us6000tzdz,2026-10-03,Russia,4.40,f
+us6000tze2,2026-10-03,Russia,4.90,f
+us6000tze6,2026-10-03,Mexico,4.50,f
+us6000tzee,2026-10-03,Chile,4.10,f
+us6000tzen,2026-10-03,Japan region,4.30,f
+us6000tzer,2026-10-03,Indonesia,5.70,f
+us6000tzf7,2026-10-03,Philippines,4.50,f
+us6000tzf8,2026-10-03,Russia,4.30,f
+us6000tzfa,2026-10-03,Alaska,3.70,f
+us6000tzfg,2026-10-03,Indonesia,5.30,f
+us6000tzfr,2026-10-04,Greece,4.30,f
+us6000tzg0,2026-10-04,South Sandwich Islands region,4.50,f
+us6000tzh0,2026-10-04,Burma (Myanmar),4.60,f
+us6000tzh9,2026-10-04,Japan,4.30,f
+us6000tzhy,2026-10-04,Ecuador,4.30,f
+us6000tzi5,2026-10-04,Indonesia,5.00,f
+us6000tzi8,2026-10-04,Indonesia,4.70,f
+us6000tzic,2026-10-04,Papua New Guinea,4.60,f
+us6000tzid,2026-10-04,Japan region,5.10,f
+us6000tzif,2026-10-04,Turkey,4.70,f
+us6000tzil,2026-10-04,Turkey,4.70,f
+us6000tzim,2026-10-02,Solomon Islands,4.60,f
+us6000tzip,2026-10-04,Turkey,5.10,f
+us6000tzis,2026-10-04,Chile,4.20,f
+us6000tzit,2026-10-02,southern East Pacific Rise,4.60,f
+us6000tziz,2026-10-04,Indonesia,4.70,f
+us6000tzj7,2026-10-04,Chile,4.40,f
+us6000tzj8,2026-10-04,south of Panama,5.00,f
+us6000tzj9,2026-10-04,New Mexico,2.60,f
+us6000tzjg,2026-10-04,Indonesia,4.20,f
+us6000tzjn,2026-10-04,Turkey,4.30,f
+us6000tzjw,2026-10-04,China,4.40,f
+us6000tzjy,2026-10-04,Turkey,4.20,f
+us6000tzka,2026-10-04,off the coast of Oregon,3.20,f
+us6000tzkm,2026-10-04,Russia,4.50,f
+us6000tzkn,2026-10-04,Afghanistan,5.00,f
+us6000tzl0,2026-10-04,off the coast of Oregon,4.30,f
+us6000tzl3,2026-10-04,Turkey,4.20,f
+us6000tzl7,2026-10-04,Indonesia,4.40,f
+us6000tzlf,2026-10-04,El Salvador,4.30,f
+us6000u0xz,2026-10-04,Micronesia,4.70,f
+us6000u0y1,2026-10-04,West Chile Rise,4.60,f
+us6000u0y5,2026-10-04,West Chile Rise,4.20,f
+us6000u0z3,2026-10-01,Russia,4.30,f
+us6000u0z4,2026-10-01,Mariana Islands region,4.10,f
+us6000u0z5,2026-10-01,Russia,4.50,f
+us6000u0z6,2026-10-01,China,4.60,f
+us6000u0za,2026-10-01,northern Mid-Atlantic Ridge,4.50,f
+us6000u0zb,2026-10-01,Papua New Guinea,4.60,f
+us6000u0zi,2026-10-01,west of the Galapagos Islands,4.60,f
+us6000u0zy,2026-10-01,Vanuatu,4.20,f
+us6000u101,2026-10-01,Japan,4.60,f
+us6000u16c,2026-10-02,northern Mid-Atlantic Ridge,4.50,f
+us6000u16d,2026-10-02,India,4.60,f
+us6000u16f,2026-10-02,Japan region,4.20,f
+us6000u16m,2026-10-02,Indonesia,4.40,f
+us6000u16p,2026-10-02,Indonesia,4.30,f
+us6000u16r,2026-10-02,Banda Sea,4.30,f
+us6000u16t,2026-10-02,Northern Mariana Islands,4.10,f
+us6000u16w,2026-10-02,Fiji region,4.20,f
+us6000u16y,2026-10-02,Tonga,4.50,f
+us6000u16z,2026-10-02,Indonesia,4.00,f
+us6000u170,2026-10-02,Northern Mariana Islands,4.00,f
+us6000u173,2026-10-02,Russia,4.50,f
+us6000u174,2026-10-02,Russia,4.60,f
+us6000u175,2026-10-02,Russia,4.20,f
+us6000u17a,2026-10-02,Russia,4.50,f
+us6000u17c,2026-10-02,Guam,4.50,f
+us6000u17d,2026-10-02,Russia,4.60,f
+us6000u17e,2026-10-02,Timor Leste,4.40,f
+us6000u17f,2026-10-02,Russia,4.10,f
+us6000u17h,2026-10-02,Russia,4.50,f
+us6000u17n,2026-10-02,Russia,4.20,f
+us6000u17p,2026-10-02,El Salvador,4.10,f
+us6000u17r,2026-10-02,Russia,4.40,f
+us6000u1t5,2026-10-03,Russia,4.30,f
+us6000u1t6,2026-10-03,Russia,4.20,f
+us6000u1t7,2026-10-03,Russia,4.50,f
+us6000u1tc,2026-10-03,Indonesia,4.30,f
+us6000u1td,2026-10-03,Russia,4.50,f
+us6000u1tj,2026-10-03,Indonesia,4.00,f
+us6000u1tm,2026-10-03,Russia,4.30,f
+us6000u1tw,2026-10-03,Mauritius,4.30,f
+us6000u1tz,2026-10-03,Reykjanes Ridge,4.30,f
+us6000u1u0,2026-10-03,west of Macquarie Island,4.20,f
+us6000u1u3,2026-10-03,China,4.10,f
+us6000u1u7,2026-10-03,central East Pacific Rise,4.60,f
+us6000u1u8,2026-10-03,Japan,4.60,f
+us6000u1ua,2026-10-03,South Sandwich Islands region,4.30,f
+us6000u228,2026-10-04,Indonesia,4.20,f
+us6000u229,2026-10-04,Colombia,4.40,f
+us6000u22d,2026-10-04,Russia,4.40,f
+us6000u22j,2026-10-04,south of the Kermadec Islands,4.50,f
+us6000u22k,2026-10-04,Japan region,4.40,f
+us6000u22m,2026-10-04,northern Mid-Atlantic Ridge,4.60,f
+us6000u22n,2026-10-04,New Zealand,4.20,f
+us6000u22x,2026-10-04,Northern Mariana Islands,4.00,f
+us6000u22z,2026-10-04,Fiji,4.20,f
+us6000u231,2026-10-04,Russia,4.20,f
+us6000u233,2026-10-04,Indonesia,4.10,f
+us6000u234,2026-10-04,Japan,4.00,f
+us6000u2lm,2026-10-01,Alaska,2.90,f
+us6000u2lq,2026-10-01,Alaska,3.10,f
+us6000u2ly,2026-10-01,Alaska,3.10,f
+us6000u3dr,2026-10-01,Alaska,2.70,f
+us6000u3ds,2026-10-01,Alaska,2.60,f
+us6000u3dz,2026-10-01,Alaska,2.60,f
+us6000u3fq,2026-10-01,Alaska,3.20,f
+us6000u3fr,2026-10-01,Alaska,2.50,f
+us6000u3gq,2026-10-01,Alaska,2.90,f
+us6000u3gr,2026-10-01,Alaska,2.80,f
+us6000u3gt,2026-10-01,Alaska,3.00,f
+us6000u3gw,2026-10-01,Alaska,3.10,f
+us6000u3i9,2026-10-02,Alaska,3.10,f
+us6000u3ia,2026-10-02,Alaska,2.70,f
+us6000u3re,2026-10-02,Alaska,3.00,f
+us6000u3w9,2026-10-02,Alaska,2.80,f
+us6000u3wg,2026-10-02,Alaska,2.50,f
+us6000u3yi,2026-10-03,Alaska,3.50,f
+us6000u3z7,2026-10-03,Alaska,3.40,f
+us6000u3zc,2026-10-03,Alaska,3.10,f
+us6000u3zd,2026-10-03,Alaska,2.70,f
+us6000uepy,2026-12-01,Chile,4.60,f
+us6000ueqc,2026-12-01,Chile,4.20,f
+us6000ueqh,2026-12-01,Kermadec Islands region,4.30,f
+us6000ueqp,2026-12-01,Turkmenistan,4.30,f
+us6000uere,2026-12-01,Alaska,3.80,f
+us6000uerf,2026-12-01,Alaska,3.80,f
+us6000uerh,2026-12-01,Alaska,4.30,f
+us6000uerk,2026-12-01,Alaska,3.90,f
+us6000ues2,2026-12-01,Timor Leste,4.80,f
+us6000ues7,2026-12-01,Argentina,4.50,f
+us6000uesm,2026-12-01,Oregon,3.90,f
+us6000uesn,2026-12-01,south of the Fiji Islands,5.00,f
+us6000uesq,2026-12-01,Alaska,3.60,f
+us6000uesx,2026-12-01,Iran,4.90,f
+us6000uetj,2026-12-01,Indonesia,4.80,f
+us6000uetn,2026-12-01,Antigua and Barbuda,4.40,f
+us6000uetq,2026-12-01,Russia,4.50,f
+us6000ueu0,2026-12-01,Colombia,4.60,f
+us6000ueu4,2026-12-01,Alaska,4.80,f
+us6000ueuh,2026-12-01,Alaska,3.80,f
+us6000ueus,2026-12-01,Alaska,4.20,f
+us6000uev4,2026-12-01,Alaska,4.30,f
+us6000uevw,2026-12-01,Alaska,4.10,f
+us6000uexk,2026-12-01,Alaska,3.70,f
+us6000uexn,2026-12-01,Timor Leste,4.20,f
+us6000uey1,2026-12-01,Alaska,3.90,f
+us6000uey2,2026-12-01,Alaska,4.20,f
+us6000uf3n,2026-12-01,West Chile Rise,4.40,f
+us6000uf6p,2026-12-01,Alaska,3.20,f
+us6000uf7h,2026-12-01,Alaska,3.00,f
+us6000ufan,2026-12-01,northern Mid-Atlantic Ridge,4.70,f
+us6000ufaq,2026-12-01,Tonga,4.50,f
+us6000ufau,2026-12-01,New Zealand,4.80,f
+us7000tv0w,2026-10-04,Alaska,3.00,f
+us7000tw6q,2026-10-04,Alaska,3.30,f
+us7000twc1,2026-10-04,Alaska,2.70,f
+uu80158331,2026-10-01,Wyoming,2.84,f
+uu80158441,2026-10-03,Utah,2.69,f

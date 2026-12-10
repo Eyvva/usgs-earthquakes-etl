@@ -1,0 +1,56 @@
+ANALYZE
+                                                      QUERY PLAN
+-----------------------------------------------------------------------------------------------------------------------
+ Limit  (cost=260.67..337.00 rows=10 width=52) (actual rows=10 loops=1)
+   Buffers: shared hit=159
+   ->  Result  (cost=260.67..772.05 rows=67 width=52) (actual rows=10 loops=1)
+         Buffers: shared hit=159
+         ->  Sort  (cost=260.67..260.84 rows=67 width=20) (actual rows=10 loops=1)
+               Sort Key: ((SubPlan 1)) DESC, r.region
+               Sort Method: top-N heapsort  Memory: 26kB
+               Buffers: shared hit=139
+               ->  Subquery Scan on r  (cost=3.79..259.22 rows=67 width=20) (actual rows=67 loops=1)
+                     Buffers: shared hit=136
+                     ->  HashAggregate  (cost=3.79..4.46 rows=67 width=12) (actual rows=67 loops=1)
+                           Group Key: daily_region.region
+                           Batches: 1  Memory Usage: 24kB
+                           Buffers: shared hit=2
+                           ->  Seq Scan on daily_region  (cost=0.00..3.43 rows=143 width=12) (actual rows=143 loops=1)
+                                 Buffers: shared hit=2
+                     SubPlan 1
+                       ->  Aggregate  (cost=3.79..3.80 rows=1 width=8) (actual rows=1 loops=67)
+                             Buffers: shared hit=134
+                             ->  Seq Scan on daily_region m  (cost=0.00..3.79 rows=2 width=4) (actual rows=2 loops=67)
+                                   Filter: (region = r.region)
+                                   Rows Removed by Filter: 141
+                                   Buffers: shared hit=134
+         SubPlan 2
+           ->  Aggregate  (cost=3.80..3.82 rows=1 width=32) (actual rows=1 loops=10)
+                 Buffers: shared hit=20
+                 ->  Seq Scan on daily_region m_1  (cost=0.00..3.79 rows=2 width=10) (actual rows=4 loops=10)
+                       Filter: (region = r.region)
+                       Rows Removed by Filter: 139
+                       Buffers: shared hit=20
+ Planning:
+   Buffers: shared hit=51
+ Planning Time: 0.102 ms
+ Execution Time: 0.408 ms
+(34 rows)
+
+                                                QUERY PLAN
+-----------------------------------------------------------------------------------------------------------
+ Limit  (cost=7.29..7.32 rows=10 width=52) (actual rows=10 loops=1)
+   Buffers: shared hit=2
+   ->  Sort  (cost=7.29..7.46 rows=67 width=52) (actual rows=10 loops=1)
+         Sort Key: (sum(events)) DESC, region
+         Sort Method: top-N heapsort  Memory: 26kB
+         Buffers: shared hit=2
+         ->  HashAggregate  (cost=4.50..5.84 rows=67 width=52) (actual rows=67 loops=1)
+               Group Key: region
+               Batches: 1  Memory Usage: 48kB
+               Buffers: shared hit=2
+               ->  Seq Scan on daily_region  (cost=0.00..3.43 rows=143 width=22) (actual rows=143 loops=1)
+                     Buffers: shared hit=2
+ Planning Time: 0.013 ms
+ Execution Time: 0.044 ms
+(14 rows)

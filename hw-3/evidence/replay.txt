@@ -1,0 +1,49 @@
+ groups | events
+--------+--------
+    143 |    360
+(1 row)
+
+ event_day  | region | events | magnitude_sum | peak_magnitude
+------------+--------+--------+---------------+----------------
+ 2026-10-01 | Alaska |     24 |         70.00 |           4.30
+ 2026-10-02 | Alaska |     11 |         31.00 |           3.80
+ 2026-10-03 | Alaska |     18 |         55.90 |           4.10
+ 2026-10-04 | Alaska |     20 |         56.60 |           3.50
+ 2026-12-01 | Alaska |     44 |        159.60 |           4.80
+(5 rows)
+
+ events | mean_magnitude | peak_magnitude
+--------+----------------+----------------
+    117 |           3.19 |           4.80
+(1 row)
+
+BEGIN
+LOCK TABLE
+CREATE TABLE
+COPY 361
+SELECT 0
+SELECT 0
+DELETE 0
+INSERT 0 0
+DELETE 0
+INSERT 0 0
+DO
+COMMIT
+ groups | events
+--------+--------
+    143 |    360
+(1 row)
+
+ event_day  | region | events | magnitude_sum | peak_magnitude
+------------+--------+--------+---------------+----------------
+ 2026-10-01 | Alaska |     24 |         70.00 |           4.30
+ 2026-10-02 | Alaska |     11 |         31.00 |           3.80
+ 2026-10-03 | Alaska |     18 |         55.90 |           4.10
+ 2026-10-04 | Alaska |     20 |         56.60 |           3.50
+ 2026-12-01 | Alaska |     44 |        159.60 |           4.80
+(5 rows)
+
+ events | mean_magnitude | peak_magnitude
+--------+----------------+----------------
+    117 |           3.19 |           4.80
+(1 row)

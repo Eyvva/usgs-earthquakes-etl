@@ -1,0 +1,49 @@
+services:
+  db:
+    image: postgres:16.4
+    environment:
+      POSTGRES_DB: seismic
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?copy .env.example to .env}
+      BI_PASSWORD: ${BI_PASSWORD:?set BI_PASSWORD}
+    volumes:
+      - warehouse:/var/lib/postgresql/data
+      - ./sample_data:/sample_data:ro
+      - ./sql:/sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres -d seismic"]
+      interval: 2s
+      timeout: 3s
+      retries: 30
+  build:
+    image: postgres:16.4
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      PGHOST: db
+      PGDATABASE: seismic
+      PGUSER: postgres
+      PGPASSWORD: ${POSTGRES_PASSWORD}
+      BI_PASSWORD: ${BI_PASSWORD}
+    volumes:
+      - ./sql:/sql:ro
+      - ./sample_data:/sample_data:ro
+    command: ["psql", "-X", "-v", "ON_ERROR_STOP=1", "-f", "/sql/schema.sql", "-f", "/sql/load.sql"]
+  grafana:
+    image: grafana/grafana:11.6.0
+    depends_on:
+      build:
+        condition: service_completed_successfully
+    ports:
+      - "127.0.0.1:${GRAFANA_PORT:-3013}:3000"
+    environment:
+      GF_SECURITY_ADMIN_PASSWORD: ${GRAFANA_PASSWORD:?set GRAFANA_PASSWORD}
+      GF_AUTH_ANONYMOUS_ENABLED: "true"
+      GF_AUTH_ANONYMOUS_ORG_ROLE: Viewer
+      GF_DASHBOARDS_DEFAULT_HOME_DASHBOARD_PATH: /dashboards/seismic.json
+      BI_PASSWORD: ${BI_PASSWORD}
+    volumes:
+      - ./grafana/provisioning:/etc/grafana/provisioning:ro
+      - ./grafana/seismic.json:/dashboards/seismic.json:ro
+volumes:
+  warehouse:

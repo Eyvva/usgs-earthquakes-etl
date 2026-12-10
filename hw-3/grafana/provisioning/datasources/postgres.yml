@@ -1,0 +1,13 @@
+apiVersion: 1
+datasources:
+  - name: Seismic DWH
+    uid: seismic-db
+    type: postgres
+    url: db:5432
+    user: bi_reader
+    jsonData:
+      database: seismic
+      sslmode: disable
+      postgresVersion: 1600
+    secureJsonData:
+      password: $BI_PASSWORD
