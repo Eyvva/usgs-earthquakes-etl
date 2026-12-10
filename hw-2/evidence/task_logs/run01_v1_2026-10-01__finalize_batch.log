@@ -1,0 +1,21 @@
+INFO - ::group::Pre task execution logs
+INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: usgs_earthquakes_dwh.finalize_batch run01_v1_2026-10-01 [queued]>
+INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: usgs_earthquakes_dwh.finalize_batch run01_v1_2026-10-01 [queued]>
+INFO - Starting attempt 1 of 2
+INFO - Executing <Task(_PythonDecoratedOperator): finalize_batch> on 2026-12-04 15:22:05+00:00
+WARNING - /home/airflow/.local/lib/python3.12/site-packages/airflow/task/task_runner/standard_task_runner.py:70 DeprecationWarning: This process (pid=318) is multi-threaded, use of fork() may lead to deadlocks in the child.
+INFO - Running: ['airflow', 'tasks', 'run', 'usgs_earthquakes_dwh', 'finalize_batch', 'run01_v1_2026-10-01', '--job-id', '9', '--raw', '--subdir', 'DAGS_FOLDER/usgs_earthquakes_dwh.py', '--cfg-path', '/tmp/tmp0j6cs3uc']
+INFO - Job 9: Subtask finalize_batch
+INFO - Started process 319 to run task
+INFO - Running <TaskInstance: usgs_earthquakes_dwh.finalize_batch run01_v1_2026-10-01 [running]> on host 7b4f40cbffaa
+INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='de-hw2' AIRFLOW_CTX_DAG_ID='usgs_earthquakes_dwh' AIRFLOW_CTX_TASK_ID='finalize_batch' AIRFLOW_CTX_EXECUTION_DATE='2026-12-04T15:22:05+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='run01_v1_2026-10-01'
+INFO - ::endgroup::
+WARNING - empty cryptography key - values will not be stored encrypted.
+INFO - Retrieving connection 'dwh_postgres'
+INFO - Batch v1:2026-10-01 finished: {'stg_rows': 71, 'rejected_rows': 0, 'ods_inserted': 71, 'ods_updated': 0, 'ods_deleted': 0, 'ods_restored': 0, 'ods_total': 71, 'ods_active': 71, 'history_versions': 71, 'history_current': 71}
+INFO - Done. Returned value was: {'stg_rows': 71, 'rejected_rows': 0, 'ods_inserted': 71, 'ods_updated': 0, 'ods_deleted': 0, 'ods_restored': 0, 'ods_total': 71, 'ods_active': 71, 'history_versions': 71, 'history_current': 71}
+INFO - ::group::Post task execution logs
+INFO - Marking task as SUCCESS. dag_id=usgs_earthquakes_dwh, task_id=finalize_batch, run_id=run01_v1_2026-10-01, execution_date=20261204T152205, start_date=20261204T152218, end_date=20261204T152218
+INFO - Task exited with return code 0
+INFO - 0 downstream tasks scheduled from follow-on schedule check
+INFO - ::endgroup::

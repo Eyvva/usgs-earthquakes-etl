@@ -1,0 +1,21 @@
+version: 2
+
+sources:
+  - name: stg
+    description: Слой исходных данных. Заполняется задачей Airflow load_stg (Python), без преобразований.
+    schema: stg
+    tables:
+      - name: load_batches
+        description: Реестр пакетов (снимок источника за окно времени события).
+        columns:
+          - name: batch_id
+            tests: [unique, not_null]
+      - name: usgs_events_raw
+        description: Сырые GeoJSON Feature в JSONB, одна строка — одна запись ответа API.
+        columns:
+          - name: batch_id
+            tests:
+              - not_null
+              - relationships:
+                  to: source('stg', 'load_batches')
+                  field: batch_id

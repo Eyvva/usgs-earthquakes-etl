@@ -1,0 +1,26 @@
+triggered run12_replay_saved_api_2026-12-01 conf={"source":"file","snapshot":"api_20261204T152523","date":"2026-12-01"}
+run run12_replay_saved_api_2026-12-01: success
+  task_id	state
+  resolve_batch	success
+  load_stg	success
+  extract_source	success
+  dbt_build_quarantine	success
+  check_stg_quality	success
+  dbt_build_history	success
+  dbt_build_ods	success
+  finalize_batch	success
+
+              run_id               |            batch_id            | stg_rows | rejected_rows | ins | upd | del | rst | ods_total | ods_active | hist_versions | hist_current 
+-----------------------------------+--------------------------------+----------+---------------+-----+-----+-----+-----+-----------+------------+---------------+--------------
+ run01_v1_2026-10-01               | v1:2026-10-01                  |       71 |             0 |  71 |   0 |   0 |   0 |        71 |         71 |            71 |           71
+ run02_v1_2026-10-02               | v1:2026-10-02                  |       75 |             0 |  75 |   0 |   0 |   0 |       146 |        146 |           146 |          146
+ run03_repeat_v1_2026-10-02        | v1:2026-10-02                  |       75 |             0 |   0 |   0 |   0 |   0 |       146 |        146 |           146 |          146
+ run04_v1_2026-10-03               | v1:2026-10-03                  |       66 |             0 |  66 |   0 |   0 |   0 |       212 |        212 |           212 |          212
+ run05_v1_2026-10-04               | v1:2026-10-04                  |       75 |             2 |  73 |   0 |   0 |   0 |       285 |        285 |           285 |          285
+ run06_v2_2026-10-02               | v2:2026-10-02                  |       75 |             0 |   1 |   3 |   1 |   0 |       286 |        285 |           290 |          286
+ run07_repeat_v2_2026-10-02        | v2:2026-10-02                  |       75 |             0 |   0 |   0 |   0 |   0 |       286 |        285 |           290 |          286
+ run08_replay_v1_2026-10-02        | v1:2026-10-02                  |       75 |             0 |   0 |   0 |   0 |   0 |       286 |        285 |           290 |          286
+ run11_api_2026-12-01              | api_20261204T152523:2026-12-01 |       75 |             0 |  75 |   0 |   0 |   0 |       361 |        360 |           365 |          361
+ run12_replay_saved_api_2026-12-01 | api_20261204T152523:2026-12-01 |       75 |             0 |   0 |   0 |   0 |   0 |       361 |        360 |           365 |          361
+(10 rows)
+

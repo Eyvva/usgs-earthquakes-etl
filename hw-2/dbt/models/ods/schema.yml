@@ -1,0 +1,70 @@
+version: 2
+
+models:
+  - name: earthquakes_rejected
+    description: Карантин — записи пакета, не прошедшие правила типизации и валидации.
+    columns:
+      - name: batch_id
+        tests: [not_null]
+      - name: reject_reason
+        tests:
+          - not_null
+          - accepted_values:
+              values: [missing_event_id, duplicate_in_batch, unexpected_event_type, missing_event_time,
+                       missing_updated, missing_magnitude, magnitude_out_of_range, missing_coordinates,
+                       coordinates_out_of_range, depth_out_of_range, unexpected_status, outside_batch_window]
+
+  - name: earthquakes
+    description: ODS — очищенное и типизированное текущее состояние каждого события (1 строка на event_id).
+    columns:
+      - name: event_id
+        description: Бизнес-ключ USGS
+        tests: [unique, not_null]
+      - name: event_time
+        tests: [not_null]
+      - name: source_updated_at
+        tests: [not_null]
+      - name: magnitude
+        tests:
+          - not_null
+          - value_between: {min_value: -2, max_value: 10}
+      - name: latitude
+        tests:
+          - not_null
+          - value_between: {min_value: -90, max_value: 90}
+      - name: longitude
+        tests:
+          - not_null
+          - value_between: {min_value: -180, max_value: 180}
+      - name: depth_km
+        tests:
+          - value_between: {min_value: -10, max_value: 800}
+      - name: review_status
+        tests:
+          - accepted_values:
+              values: [automatic, reviewed]
+      - name: change_type
+        tests:
+          - not_null
+          - accepted_values:
+              values: [insert, update, delete, restore]
+      - name: row_hash
+        tests: [not_null]
+      - name: version_ts
+        tests: [not_null]
+      - name: batch_id
+        tests:
+          - not_null
+          - relationships:
+              to: source('stg', 'load_batches')
+              field: batch_id
+
+  - name: earthquakes_scd2
+    description: Представление SCD2-истории (valid_from, valid_to, is_current).
+    columns:
+      - name: version_id
+        tests: [unique, not_null]
+      - name: event_id
+        tests: [not_null]
+      - name: valid_from
+        tests: [not_null]

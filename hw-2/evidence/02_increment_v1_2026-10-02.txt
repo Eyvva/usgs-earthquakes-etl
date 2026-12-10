@@ -1,0 +1,54 @@
+# 02_increment_v1_2026-10-02
+# run_id: run02_v1_2026-10-02
+# conf:   {"source":"file","snapshot":"v1","date":"2026-10-02"}
+
+triggered run02_v1_2026-10-02 conf={"source":"file","snapshot":"v1","date":"2026-10-02"}
+run run02_v1_2026-10-02: success
+  task_id	state
+  load_stg	success
+  resolve_batch	success
+  extract_source	success
+  check_stg_quality	success
+  dbt_build_quarantine	success
+  dbt_build_ods	success
+  dbt_build_history	success
+  finalize_batch	success
+
+# Состояние слоёв после запуска (sql/checks/layers.sql)
+== STG: пакеты
+   batch_id    | status | record_count | api_reported_count | load_attempts |   snapshot_at    
+---------------+--------+--------------+--------------------+---------------+------------------
+ v1:2026-10-01 | loaded |           71 |                 71 |             1 | 2026-12-04 15:08
+ v1:2026-10-02 | loaded |           75 |                 75 |             1 | 2026-10-03 06:00
+(2 rows)
+
+== STG: строки по пакетам и уникальность (batch_id, event_id)
+   batch_id    | rows | distinct_event_ids 
+---------------+------+--------------------
+ v1:2026-10-01 |   71 |                 71
+ v1:2026-10-02 |   75 |                 75
+(2 rows)
+
+== ODS: строки, уникальность event_id, состояние
+ rows | distinct_event_ids | active | deleted 
+------+--------------------+--------+---------
+  146 |                146 |    146 |       0
+(1 row)
+
+== ODS: карантин по пакетам и причинам
+ batch_id | reject_reason | rows 
+----------+---------------+------
+(0 rows)
+
+== История SCD2: версии, актуальные версии, ключи с >1 актуальной версией
+ versions | current_versions | entities | keys_with_many_current 
+----------+------------------+----------+------------------------
+      146 |              146 |      146 |                      0
+(1 row)
+
+== Прогресс инкремента (водяной знак)
+     pipeline     |    last_window_end     | last_batch_id |   last_generated_at    
+------------------+------------------------+---------------+------------------------
+ usgs_earthquakes | 2026-10-03 00:00:00+00 | v1:2026-10-02 | 2026-10-03 06:00:00+00
+(1 row)
+

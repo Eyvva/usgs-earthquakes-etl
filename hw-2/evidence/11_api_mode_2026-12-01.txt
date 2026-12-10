@@ -1,0 +1,15 @@
+triggered run11_api_2026-12-01 conf={"source":"api","date":"2026-12-01"}
+run run11_api_2026-12-01: success
+  task_id	state
+  dbt_build_ods	success
+  resolve_batch	success
+  extract_source	success
+  load_stg	success
+  check_stg_quality	success
+  dbt_build_history	success
+  dbt_build_quarantine	success
+  finalize_batch	success
+api_20261204T152523
+
+data/usgs/api_20261204T152523:
+2026-12-01.geojson

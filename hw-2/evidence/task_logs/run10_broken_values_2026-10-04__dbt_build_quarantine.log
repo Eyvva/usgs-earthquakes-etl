@@ -1,0 +1,115 @@
+INFO - ::group::Pre task execution logs
+INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: usgs_earthquakes_dwh.dbt_build_quarantine run10_broken_values_2026-10-04 [queued]>
+INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: usgs_earthquakes_dwh.dbt_build_quarantine run10_broken_values_2026-10-04 [queued]>
+INFO - Starting attempt 1 of 1
+INFO - Executing <Task(BashOperator): dbt_build_quarantine> on 2026-12-04 15:25:02+00:00
+WARNING - /home/airflow/.local/lib/python3.12/site-packages/airflow/task/task_runner/standard_task_runner.py:70 DeprecationWarning: This process (pid=1476) is multi-threaded, use of fork() may lead to deadlocks in the child.
+INFO - Started process 1477 to run task
+INFO - Running: ['airflow', 'tasks', 'run', 'usgs_earthquakes_dwh', 'dbt_build_quarantine', 'run10_broken_values_2026-10-04', '--job-id', '74', '--raw', '--subdir', 'DAGS_FOLDER/usgs_earthquakes_dwh.py', '--cfg-path', '/tmp/tmp0c3l8kxr']
+INFO - Job 74: Subtask dbt_build_quarantine
+INFO - Running <TaskInstance: usgs_earthquakes_dwh.dbt_build_quarantine run10_broken_values_2026-10-04 [running]> on host 7b4f40cbffaa
+INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='de-hw2' AIRFLOW_CTX_DAG_ID='usgs_earthquakes_dwh' AIRFLOW_CTX_TASK_ID='dbt_build_quarantine' AIRFLOW_CTX_EXECUTION_DATE='2026-12-04T15:25:02+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='run10_broken_values_2026-10-04'
+INFO - ::endgroup::
+INFO - Tmp dir root location: /tmp
+INFO - Running command: ['/usr/bin/bash', '-c', 'cd /opt/airflow/dbt && /opt/dbt-venv/bin/dbt build --select earthquakes_rejected --indirect-selection buildable --vars "{batch_id: \'$BATCH_ID\', max_reject_share: $DQ_MAX_REJECT_SHARE}"']
+INFO - Output:
+INFO - 15:25:08  Running with dbt=1.9.4
+INFO - 15:25:08  Registered adapter: postgres=1.9.0
+INFO - 15:25:08  Unable to do partial parsing because config vars, config profile, or config target have changed
+INFO - 15:25:08  Found 4 models, 33 data tests, 1 snapshot, 2 sources, 439 macros
+INFO - 15:25:08
+INFO - 15:25:08  Concurrency: 2 threads (target='dwh')
+INFO - 15:25:08
+INFO - 15:25:08  1 of 5 START sql incremental model ods.earthquakes_rejected .................... [RUN]
+INFO - 15:25:09  1 of 5 OK created sql incremental model ods.earthquakes_rejected ............... [INSERT 0 8 in 0.06s]
+INFO - 15:25:09  2 of 5 START test accepted_values_earthquakes_rejected_reject_reason__missing_event_id__duplicate_in_batch__unexpected_event_type__missing_event_time__missing_updated__missing_magnitude__magnitude_out_of_range__missing_coordinates__coordinates_out_of_range__depth_out_of_range__unexpected_status__outside_batch_window  [RUN]
+INFO - 15:25:09  3 of 5 START test assert_reject_share_below_threshold .......................... [RUN]
+INFO - 15:25:09  2 of 5 PASS accepted_values_earthquakes_rejected_reject_reason__missing_event_id__duplicate_in_batch__unexpected_event_type__missing_event_time__missing_updated__missing_magnitude__magnitude_out_of_range__missing_coordinates__coordinates_out_of_range__depth_out_of_range__unexpected_status__outside_batch_window  [PASS in 0.02s]
+INFO - 15:25:09  3 of 5 FAIL 1 assert_reject_share_below_threshold .............................. [FAIL 1 in 0.02s]
+INFO - 15:25:09  4 of 5 START test not_null_earthquakes_rejected_batch_id ....................... [RUN]
+INFO - 15:25:09  5 of 5 START test not_null_earthquakes_rejected_reject_reason .................. [RUN]
+INFO - 15:25:09  4 of 5 PASS not_null_earthquakes_rejected_batch_id ............................. [PASS in 0.01s]
+INFO - 15:25:09  5 of 5 PASS not_null_earthquakes_rejected_reject_reason ........................ [PASS in 0.01s]
+INFO - 15:25:09
+INFO - 15:25:09  Finished running 1 incremental model, 4 data tests in 0 hours 0 minutes and 0.14 seconds (0.14s).
+INFO - 15:25:09
+INFO - 15:25:09  Completed with 1 error, 0 partial successes, and 0 warnings:
+INFO - 15:25:09
+INFO - 15:25:09  Failure in test assert_reject_share_below_threshold (tests/assert_reject_share_below_threshold.sql)
+INFO - 15:25:09    Got 1 result, configured to fail if != 0
+INFO - 15:25:09
+INFO - 15:25:09    compiled code at /tmp/dbt/target/compiled/usgs_dwh/tests/assert_reject_share_below_threshold.sql
+INFO - 15:25:09
+INFO - 15:25:09  Done. PASS=4 WARN=0 ERROR=1 SKIP=0 TOTAL=5
+INFO - Command exited with return code 1
+ERROR - Task failed with exception
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/taskinstance.py", line 768, in _execute_task
+    result = _execute_callable(context=context, **execute_callable_kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/taskinstance.py", line 734, in _execute_callable
+    return ExecutionCallableRunner(
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/utils/operator_helpers.py", line 252, in run
+    return self.func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/baseoperator.py", line 424, in wrapper
+    return func(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/operators/bash.py", line 276, in execute
+    raise AirflowException(
+airflow.exceptions.AirflowException: Bash command failed. The command returned a non-zero exit code 1.
+INFO - Marking task as FAILED. dag_id=usgs_earthquakes_dwh, task_id=dbt_build_quarantine, run_id=run10_broken_values_2026-10-04, execution_date=20261204T152502, start_date=20261204T152507, end_date=20261204T152510
+INFO - ::group::Post task execution logs
+ERROR - Failed to execute job 74 for task dbt_build_quarantine (Bash command failed. The command returned a non-zero exit code 1.; 1477)
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/task/task_runner/standard_task_runner.py", line 117, in _start_by_fork
+    ret = args.func(args, dag=self.dag)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/cli/cli_config.py", line 49, in command
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/utils/cli.py", line 116, in wrapper
+    return f(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/cli/commands/task_command.py", line 483, in task_run
+    task_return_code = _run_task_by_selected_method(args, _dag, ti)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/cli/commands/task_command.py", line 256, in _run_task_by_selected_method
+    return _run_raw_task(args, ti)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/cli/commands/task_command.py", line 341, in _run_raw_task
+    return ti._run_raw_task(
+           ^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/utils/session.py", line 97, in wrapper
+    return func(*args, session=session, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/taskinstance.py", line 3006, in _run_raw_task
+    return _run_raw_task(
+           ^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/taskinstance.py", line 274, in _run_raw_task
+    TaskInstance._execute_task_with_callbacks(
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/taskinstance.py", line 3161, in _execute_task_with_callbacks
+    result = self._execute_task(context, task_orig)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/taskinstance.py", line 3185, in _execute_task
+    return _execute_task(self, context, task_orig)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/taskinstance.py", line 768, in _execute_task
+    result = _execute_callable(context=context, **execute_callable_kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/taskinstance.py", line 734, in _execute_callable
+    return ExecutionCallableRunner(
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/utils/operator_helpers.py", line 252, in run
+    return self.func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/baseoperator.py", line 424, in wrapper
+    return func(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/operators/bash.py", line 276, in execute
+    raise AirflowException(
+airflow.exceptions.AirflowException: Bash command failed. The command returned a non-zero exit code 1.
+INFO - Task exited with return code 1
+INFO - 0 downstream tasks scheduled from follow-on schedule check
+INFO - ::endgroup::

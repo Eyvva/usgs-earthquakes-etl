@@ -1,0 +1,26 @@
+INFO - ::group::Pre task execution logs
+INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: usgs_earthquakes_dwh.check_stg_quality run01_v1_2026-10-01 [queued]>
+INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: usgs_earthquakes_dwh.check_stg_quality run01_v1_2026-10-01 [queued]>
+INFO - Starting attempt 1 of 1
+INFO - Executing <Task(_PythonDecoratedOperator): check_stg_quality> on 2026-12-04 15:22:05+00:00
+WARNING - /home/airflow/.local/lib/python3.12/site-packages/airflow/task/task_runner/standard_task_runner.py:70 DeprecationWarning: This process (pid=235) is multi-threaded, use of fork() may lead to deadlocks in the child.
+INFO - Running: ['airflow', 'tasks', 'run', 'usgs_earthquakes_dwh', 'check_stg_quality', 'run01_v1_2026-10-01', '--job-id', '5', '--raw', '--subdir', 'DAGS_FOLDER/usgs_earthquakes_dwh.py', '--cfg-path', '/tmp/tmpa000qb8h']
+INFO - Job 5: Subtask check_stg_quality
+INFO - Started process 236 to run task
+INFO - Running <TaskInstance: usgs_earthquakes_dwh.check_stg_quality run01_v1_2026-10-01 [running]> on host 7b4f40cbffaa
+INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='de-hw2' AIRFLOW_CTX_DAG_ID='usgs_earthquakes_dwh' AIRFLOW_CTX_TASK_ID='check_stg_quality' AIRFLOW_CTX_EXECUTION_DATE='2026-12-04T15:22:05+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='run01_v1_2026-10-01'
+INFO - ::endgroup::
+WARNING - empty cryptography key - values will not be stored encrypted.
+INFO - Retrieving connection 'dwh_postgres'
+INFO - DQ stg | batch_registered                     | error | failed=0    | PASS
+INFO - DQ stg | batch_not_empty                      | error | failed=0    | PASS
+INFO - DQ stg | completeness_vs_api_count            | error | failed=0    | PASS
+INFO - DQ stg | event_id_not_null                    | error | failed=0    | PASS
+INFO - DQ stg | event_id_unique                      | error | failed=0    | PASS
+INFO - DQ stg | feature_has_properties_and_geometry  | warn  | failed=0    | PASS
+INFO - Done. Returned value was: {'batch_registered': 0, 'batch_not_empty': 0, 'completeness_vs_api_count': 0, 'event_id_not_null': 0, 'event_id_unique': 0, 'feature_has_properties_and_geometry': 0}
+INFO - ::group::Post task execution logs
+INFO - Marking task as SUCCESS. dag_id=usgs_earthquakes_dwh, task_id=check_stg_quality, run_id=run01_v1_2026-10-01, execution_date=20261204T152205, start_date=20261204T152208, end_date=20261204T152208
+INFO - Task exited with return code 0
+INFO - 1 downstream tasks scheduled from follow-on schedule check
+INFO - ::endgroup::

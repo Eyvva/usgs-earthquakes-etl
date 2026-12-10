@@ -1,0 +1,44 @@
+INFO - ::group::Pre task execution logs
+INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: usgs_earthquakes_dwh.dbt_build_quarantine run01_v1_2026-10-01 [queued]>
+INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: usgs_earthquakes_dwh.dbt_build_quarantine run01_v1_2026-10-01 [queued]>
+INFO - Starting attempt 1 of 1
+INFO - Executing <Task(BashOperator): dbt_build_quarantine> on 2026-12-04 15:22:05+00:00
+INFO - Running: ['airflow', 'tasks', 'run', 'usgs_earthquakes_dwh', 'dbt_build_quarantine', 'run01_v1_2026-10-01', '--job-id', '6', '--raw', '--subdir', 'DAGS_FOLDER/usgs_earthquakes_dwh.py', '--cfg-path', '/tmp/tmpcgd46f5l']
+INFO - Job 6: Subtask dbt_build_quarantine
+WARNING - /home/airflow/.local/lib/python3.12/site-packages/airflow/task/task_runner/standard_task_runner.py:70 DeprecationWarning: This process (pid=238) is multi-threaded, use of fork() may lead to deadlocks in the child.
+INFO - Started process 239 to run task
+INFO - Running <TaskInstance: usgs_earthquakes_dwh.dbt_build_quarantine run01_v1_2026-10-01 [running]> on host 7b4f40cbffaa
+INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='de-hw2' AIRFLOW_CTX_DAG_ID='usgs_earthquakes_dwh' AIRFLOW_CTX_TASK_ID='dbt_build_quarantine' AIRFLOW_CTX_EXECUTION_DATE='2026-12-04T15:22:05+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='run01_v1_2026-10-01'
+INFO - ::endgroup::
+INFO - Tmp dir root location: /tmp
+INFO - Running command: ['/usr/bin/bash', '-c', 'cd /opt/airflow/dbt && /opt/dbt-venv/bin/dbt build --select earthquakes_rejected --indirect-selection buildable --vars "{batch_id: \'$BATCH_ID\', max_reject_share: $DQ_MAX_REJECT_SHARE}"']
+INFO - Output:
+INFO - 15:22:10  Running with dbt=1.9.4
+INFO - 15:22:10  Registered adapter: postgres=1.9.0
+INFO - 15:22:10  Unable to do partial parsing because saved manifest not found. Starting full parse.
+INFO - 15:22:10  Found 4 models, 33 data tests, 1 snapshot, 2 sources, 439 macros
+INFO - 15:22:10
+INFO - 15:22:10  Concurrency: 2 threads (target='dwh')
+INFO - 15:22:10
+INFO - 15:22:10  1 of 5 START sql incremental model ods.earthquakes_rejected .................... [RUN]
+INFO - 15:22:10  1 of 5 OK created sql incremental model ods.earthquakes_rejected ............... [SELECT 0 in 0.04s]
+INFO - 15:22:10  2 of 5 START test accepted_values_earthquakes_rejected_reject_reason__missing_event_id__duplicate_in_batch__unexpected_event_type__missing_event_time__missing_updated__missing_magnitude__magnitude_out_of_range__missing_coordinates__coordinates_out_of_range__depth_out_of_range__unexpected_status__outside_batch_window  [RUN]
+INFO - 15:22:10  3 of 5 START test assert_reject_share_below_threshold .......................... [RUN]
+INFO - 15:22:10  3 of 5 PASS assert_reject_share_below_threshold ................................ [PASS in 0.02s]
+INFO - 15:22:10  4 of 5 START test not_null_earthquakes_rejected_batch_id ....................... [RUN]
+INFO - 15:22:10  2 of 5 PASS accepted_values_earthquakes_rejected_reject_reason__missing_event_id__duplicate_in_batch__unexpected_event_type__missing_event_time__missing_updated__missing_magnitude__magnitude_out_of_range__missing_coordinates__coordinates_out_of_range__depth_out_of_range__unexpected_status__outside_batch_window  [PASS in 0.02s]
+INFO - 15:22:10  5 of 5 START test not_null_earthquakes_rejected_reject_reason .................. [RUN]
+INFO - 15:22:10  4 of 5 PASS not_null_earthquakes_rejected_batch_id ............................. [PASS in 0.01s]
+INFO - 15:22:10  5 of 5 PASS not_null_earthquakes_rejected_reject_reason ........................ [PASS in 0.01s]
+INFO - 15:22:10
+INFO - 15:22:10  Finished running 1 incremental model, 4 data tests in 0 hours 0 minutes and 0.11 seconds (0.11s).
+INFO - 15:22:10
+INFO - 15:22:10  Completed successfully
+INFO - 15:22:10
+INFO - 15:22:10  Done. PASS=5 WARN=0 ERROR=0 SKIP=0 TOTAL=5
+INFO - Command exited with return code 0
+INFO - ::group::Post task execution logs
+INFO - Marking task as SUCCESS. dag_id=usgs_earthquakes_dwh, task_id=dbt_build_quarantine, run_id=run01_v1_2026-10-01, execution_date=20261204T152205, start_date=20261204T152209, end_date=20261204T152212
+INFO - Task exited with return code 0
+INFO - 1 downstream tasks scheduled from follow-on schedule check
+INFO - ::endgroup::

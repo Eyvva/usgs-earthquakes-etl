@@ -1,0 +1,19 @@
+INFO - ::group::Pre task execution logs
+INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: usgs_earthquakes_dwh.extract_source run01_v1_2026-10-01 [queued]>
+INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: usgs_earthquakes_dwh.extract_source run01_v1_2026-10-01 [queued]>
+INFO - Starting attempt 1 of 4
+INFO - Executing <Task(_PythonDecoratedOperator): extract_source> on 2026-12-04 15:22:05+00:00
+WARNING - /home/airflow/.local/lib/python3.12/site-packages/airflow/task/task_runner/standard_task_runner.py:70 DeprecationWarning: This process (pid=224) is multi-threaded, use of fork() may lead to deadlocks in the child.
+INFO - Started process 225 to run task
+INFO - Running: ['airflow', 'tasks', 'run', 'usgs_earthquakes_dwh', 'extract_source', 'run01_v1_2026-10-01', '--job-id', '3', '--raw', '--subdir', 'DAGS_FOLDER/usgs_earthquakes_dwh.py', '--cfg-path', '/tmp/tmpse2hiou5']
+INFO - Job 3: Subtask extract_source
+INFO - Running <TaskInstance: usgs_earthquakes_dwh.extract_source run01_v1_2026-10-01 [running]> on host 7b4f40cbffaa
+INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='de-hw2' AIRFLOW_CTX_DAG_ID='usgs_earthquakes_dwh' AIRFLOW_CTX_TASK_ID='extract_source' AIRFLOW_CTX_EXECUTION_DATE='2026-12-04T15:22:05+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='run01_v1_2026-10-01'
+INFO - ::endgroup::
+INFO - Extracted: {'path': '/opt/airflow/sample_data/usgs/v1/2026-10-01.geojson', 'generated_ms': 1796396931000, 'reported_count': 71, 'record_count': 71}
+INFO - Done. Returned value was: {'path': '/opt/airflow/sample_data/usgs/v1/2026-10-01.geojson', 'generated_ms': 1796396931000, 'reported_count': 71, 'record_count': 71}
+INFO - ::group::Post task execution logs
+INFO - Marking task as SUCCESS. dag_id=usgs_earthquakes_dwh, task_id=extract_source, run_id=run01_v1_2026-10-01, execution_date=20261204T152205, start_date=20261204T152206, end_date=20261204T152206
+INFO - Task exited with return code 0
+INFO - 1 downstream tasks scheduled from follow-on schedule check
+INFO - ::endgroup::

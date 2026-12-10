@@ -1,0 +1,52 @@
+INFO - ::group::Pre task execution logs
+INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: usgs_earthquakes_dwh.dbt_build_history run06_v2_2026-10-02 [queued]>
+INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: usgs_earthquakes_dwh.dbt_build_history run06_v2_2026-10-02 [queued]>
+INFO - Starting attempt 1 of 1
+INFO - Executing <Task(BashOperator): dbt_build_history> on 2026-12-04 15:23:53+00:00
+WARNING - /home/airflow/.local/lib/python3.12/site-packages/airflow/task/task_runner/standard_task_runner.py:70 DeprecationWarning: This process (pid=1035) is multi-threaded, use of fork() may lead to deadlocks in the child.
+INFO - Started process 1036 to run task
+INFO - Running: ['airflow', 'tasks', 'run', 'usgs_earthquakes_dwh', 'dbt_build_history', 'run06_v2_2026-10-02', '--job-id', '48', '--raw', '--subdir', 'DAGS_FOLDER/usgs_earthquakes_dwh.py', '--cfg-path', '/tmp/tmprxlpqkm5']
+INFO - Job 48: Subtask dbt_build_history
+INFO - Running <TaskInstance: usgs_earthquakes_dwh.dbt_build_history run06_v2_2026-10-02 [running]> on host 7b4f40cbffaa
+INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='de-hw2' AIRFLOW_CTX_DAG_ID='usgs_earthquakes_dwh' AIRFLOW_CTX_TASK_ID='dbt_build_history' AIRFLOW_CTX_EXECUTION_DATE='2026-12-04T15:23:53+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='run06_v2_2026-10-02'
+INFO - ::endgroup::
+INFO - Tmp dir root location: /tmp
+INFO - Running command: ['/usr/bin/bash', '-c', 'cd /opt/airflow/dbt && /opt/dbt-venv/bin/dbt build --select earthquakes_history earthquakes_scd2 --indirect-selection buildable --vars "{batch_id: \'$BATCH_ID\', max_reject_share: $DQ_MAX_REJECT_SHARE}"']
+INFO - Output:
+INFO - 15:24:04  Running with dbt=1.9.4
+INFO - 15:24:04  Registered adapter: postgres=1.9.0
+INFO - 15:24:04  Found 4 models, 33 data tests, 1 snapshot, 2 sources, 439 macros
+INFO - 15:24:04
+INFO - 15:24:04  Concurrency: 2 threads (target='dwh')
+INFO - 15:24:04
+INFO - 15:24:04  1 of 9 START snapshot ods.earthquakes_history .................................. [RUN]
+INFO - 15:24:05  Data type of snapshot table timestamp columns (DATETIME) doesn't match derived column 'updated_at' (DATETIMETZ). Please update snapshot config 'updated_at'.
+INFO - 15:24:05  1 of 9 OK snapshotted ods.earthquakes_history .................................. [INSERT 0 5 in 0.07s]
+INFO - 15:24:05  2 of 9 START sql view model ods.earthquakes_scd2 ............................... [RUN]
+INFO - 15:24:05  2 of 9 OK created sql view model ods.earthquakes_scd2 .......................... [CREATE VIEW in 0.02s]
+INFO - 15:24:05  3 of 9 START test assert_history_current_matches_ods ........................... [RUN]
+INFO - 15:24:05  4 of 9 START test assert_history_intervals_valid ............................... [RUN]
+INFO - 15:24:05  3 of 9 PASS assert_history_current_matches_ods ................................. [PASS in 0.02s]
+INFO - 15:24:05  5 of 9 START test assert_history_single_current_version ........................ [RUN]
+INFO - 15:24:05  4 of 9 PASS assert_history_intervals_valid ..................................... [PASS in 0.02s]
+INFO - 15:24:05  6 of 9 START test not_null_earthquakes_scd2_event_id ........................... [RUN]
+INFO - 15:24:05  5 of 9 PASS assert_history_single_current_version .............................. [PASS in 0.01s]
+INFO - 15:24:05  7 of 9 START test not_null_earthquakes_scd2_valid_from ......................... [RUN]
+INFO - 15:24:05  6 of 9 PASS not_null_earthquakes_scd2_event_id ................................. [PASS in 0.01s]
+INFO - 15:24:05  8 of 9 START test not_null_earthquakes_scd2_version_id ......................... [RUN]
+INFO - 15:24:05  7 of 9 PASS not_null_earthquakes_scd2_valid_from ............................... [PASS in 0.01s]
+INFO - 15:24:05  9 of 9 START test unique_earthquakes_scd2_version_id ........................... [RUN]
+INFO - 15:24:05  8 of 9 PASS not_null_earthquakes_scd2_version_id ............................... [PASS in 0.01s]
+INFO - 15:24:05  9 of 9 PASS unique_earthquakes_scd2_version_id ................................. [PASS in 0.01s]
+INFO - 15:24:05
+INFO - 15:24:05  Finished running 1 snapshot, 7 data tests, 1 view model in 0 hours 0 minutes and 0.18 seconds (0.18s).
+INFO - 15:24:05
+INFO - 15:24:05  Completed successfully
+INFO - 15:24:05
+INFO - 15:24:05  Done. PASS=9 WARN=0 ERROR=0 SKIP=0 TOTAL=9
+INFO - Command exited with return code 0
+INFO - ::group::Post task execution logs
+INFO - Marking task as SUCCESS. dag_id=usgs_earthquakes_dwh, task_id=dbt_build_history, run_id=run06_v2_2026-10-02, execution_date=20261204T152353, start_date=20261204T152404, end_date=20261204T152406
+INFO - Task exited with return code 0
+INFO - 1 downstream tasks scheduled from follow-on schedule check
+INFO - ::endgroup::

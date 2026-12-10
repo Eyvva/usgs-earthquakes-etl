@@ -1,0 +1,70 @@
+# 10_dq_fail_reject_share
+# run_id: run10_broken_values_2026-10-04
+# conf:   {"source":"file","snapshot":"broken_values","date":"2026-10-04"}
+
+triggered run10_broken_values_2026-10-04 conf={"source":"file","snapshot":"broken_values","date":"2026-10-04"}
+run run10_broken_values_2026-10-04: failed
+  task_id	state
+  resolve_batch	success
+  extract_source	success
+  load_stg	success
+  check_stg_quality	success
+  dbt_build_ods	upstream_failed
+  dbt_build_quarantine	failed
+  dbt_build_history	upstream_failed
+  finalize_batch	upstream_failed
+
+# Состояние слоёв после запуска (sql/checks/layers.sql)
+== STG: пакеты
+         batch_id         |  status   | record_count | api_reported_count | load_attempts |   snapshot_at    
+--------------------------+-----------+--------------+--------------------+---------------+------------------
+ v1:2026-10-01            | loaded    |           71 |                 71 |             1 | 2026-12-04 15:08
+ v1:2026-10-02            | loaded    |           75 |                 75 |             3 | 2026-10-03 06:00
+ v2:2026-10-02            | loaded    |           75 |                 75 |             2 | 2026-12-04 15:08
+ v1:2026-10-03            | loaded    |           66 |                 66 |             1 | 2026-12-04 15:08
+ v1:2026-10-04            | loaded    |           75 |                 75 |             1 | 2026-12-04 15:08
+ broken_dup:2026-10-04    | extracted |           76 |                 76 |             1 | 2026-12-04 15:08
+ broken_values:2026-10-04 | extracted |           75 |                 75 |             1 | 2026-12-04 15:08
+(7 rows)
+
+== STG: строки по пакетам и уникальность (batch_id, event_id)
+         batch_id         | rows | distinct_event_ids 
+--------------------------+------+--------------------
+ broken_dup:2026-10-04    |   76 |                 75
+ broken_values:2026-10-04 |   75 |                 75
+ v1:2026-10-01            |   71 |                 71
+ v1:2026-10-02            |   75 |                 75
+ v1:2026-10-03            |   66 |                 66
+ v1:2026-10-04            |   75 |                 75
+ v2:2026-10-02            |   75 |                 75
+(7 rows)
+
+== ODS: строки, уникальность event_id, состояние
+ rows | distinct_event_ids | active | deleted 
+------+--------------------+--------+---------
+  286 |                286 |    285 |       1
+(1 row)
+
+== ODS: карантин по пакетам и причинам
+         batch_id         |      reject_reason       | rows 
+--------------------------+--------------------------+------
+ broken_values:2026-10-04 | coordinates_out_of_range |    2
+ broken_values:2026-10-04 | magnitude_out_of_range   |    2
+ broken_values:2026-10-04 | missing_coordinates      |    2
+ broken_values:2026-10-04 | missing_magnitude        |    2
+ v1:2026-10-04            | coordinates_out_of_range |    1
+ v1:2026-10-04            | missing_magnitude        |    1
+(6 rows)
+
+== История SCD2: версии, актуальные версии, ключи с >1 актуальной версией
+ versions | current_versions | entities | keys_with_many_current 
+----------+------------------+----------+------------------------
+      290 |              286 |      286 |                      0
+(1 row)
+
+== Прогресс инкремента (водяной знак)
+     pipeline     |    last_window_end     | last_batch_id |   last_generated_at    
+------------------+------------------------+---------------+------------------------
+ usgs_earthquakes | 2026-10-05 00:00:00+00 | v1:2026-10-04 | 2026-12-04 15:08:54+00
+(1 row)
+

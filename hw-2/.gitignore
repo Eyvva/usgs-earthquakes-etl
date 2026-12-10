@@ -1,0 +1,20 @@
+# Секреты
+.env
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Airflow / dbt служебные каталоги
+logs/
+data/
+dbt/target/
+dbt/logs/
+dbt/dbt_packages/
+dbt/.user.yml
+
+# ОС и IDE
+.DS_Store
+.idea/
+.vscode/

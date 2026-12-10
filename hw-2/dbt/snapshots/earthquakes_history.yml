@@ -1,0 +1,12 @@
+snapshots:
+  - name: earthquakes_history
+    description: >
+      SCD2-история событий. Бизнес-ключ — event_id. Новая версия появляется, когда в ODS
+      растёт version_ts (время изменения в USGS либо момент снимка, где замечено удаление/восстановление).
+      dbt_valid_from / dbt_valid_to — интервал действия версии, dbt_valid_to IS NULL — актуальная версия.
+    relation: ref('earthquakes')
+    config:
+      schema: ods
+      unique_key: event_id
+      strategy: timestamp
+      updated_at: version_ts

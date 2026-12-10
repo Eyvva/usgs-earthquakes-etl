@@ -1,0 +1,3022 @@
+{
+ "type": "FeatureCollection",
+ "metadata": {
+  "generated": 1791007200000,
+  "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2026-10-02T00:00:00&endtime=2026-10-03T00:00:00&minmagnitude=2.5&eventtype=earthquake&orderby=time-asc",
+  "title": "USGS Earthquakes",
+  "status": 200,
+  "api": "2.8.4",
+  "count": 75,
+  "note": "Derived early snapshot, see sample_data/make_snapshots.py"
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "mag": 4.3,
+    "place": "northern Mid-Atlantic Ridge",
+    "time": 1790900646995,
+    "updated": 1790901846995,
+    "tz": null,
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000u16c",
+    "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000u16c&format=geojson",
+    "felt": null,
+    "cdi": null,
+    "mmi": null,
+    "alert": null,
+    "status": "automatic",
+    "tsunami": 0,
+    "sig": 312,
+    "net": "us",
+    "code": "6000u16c",
+    "ids": ",us6000u16c,",
+    "sources": ",us,",
+    "types": ",origin,phase-data,",
+    "nst": 29,
+    "dmin": 16.083,
+    "rms": 0.33,
+    "gap": 172,
+    "magType": "mb",
+    "type": "earthquake",
+    "title": "M 4.3 - northern Mid-Atlantic Ridge"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -45.8948,
+     23.8249,
+     10
+    ]
+   },
+   "id": "us6000u16c"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "mag": 4.9,
+    "place": "250 km N of Bamboo Flat, India",
+    "time": 1790902353122,
+    "updated": 1790903553122,
+    "tz": null,
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000u16d",
+    "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000u16d&format=geojson",
+    "felt": null,
+    "cdi": null,
+    "mmi": null,
+    "alert": null,
+    "status": "automatic",
+    "tsunami": 0,
+    "sig": 326,
+    "net": "us",
+    "code": "6000u16d",
+    "ids": ",us6000u16d,",
+    "sources": ",us,",
+    "types": ",origin,phase-data,",
+    "nst": 23,
+    "dmin": 5.993,
+    "rms": 0.86,
+    "gap": 102,
+    "magType": "mb",
+    "type": "earthquake",
+    "title": "M 4.9 - 250 km N of Bamboo Flat, India"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     92.9585,
+     13.9562,
+     10
+    ]
+   },
+   "id": "us6000u16d"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "mag": 4.1,
+    "place": "Izu Islands, Japan region",
+    "time": 1790903055704,
+    "updated": 1790904255704,
+    "tz": null,
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000u16f",
+    "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000u16f&format=geojson",
+    "felt": null,
+    "cdi": null,
+    "mmi": null,
+    "alert": null,
+    "status": "automatic",
+    "tsunami": 0,
+    "sig": 271,
+    "net": "us",
+    "code": "6000u16f",
+    "ids": ",us6000u16f,",
+    "sources": ",us,",
+    "types": ",origin,phase-data,",
+    "nst": 17,
+    "dmin": 3.759,
+    "rms": 0.28,
+    "gap": 144,
+    "magType": "mb",
+    "type": "earthquake",
+    "title": "M 4.1 - Izu Islands, Japan region"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     141.946,
+     30.8623,
+     10
+    ]
+   },
+   "id": "us6000u16f"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "mag": 4.6,
+    "place": "48 km SSE of Lata, Solomon Islands",
+    "time": 1790906558088,
+    "updated": 1792985757040,
+    "tz": null,
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000tzim",
+    "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000tzim&format=geojson",
+    "felt": null,
+    "cdi": null,
+    "mmi": null,
+    "alert": null,
+    "status": "reviewed",
+    "tsunami": 0,
+    "sig": 326,
+    "net": "us",
+    "code": "6000tzim",
+    "ids": ",us6000tzim,",
+    "sources": ",us,",
+    "types": ",origin,phase-data,",
+    "nst": 39,
+    "dmin": 6.088,
+    "rms": 0.91,
+    "gap": 116,
+    "magType": "mb",
+    "type": "earthquake",
+    "title": "M 4.6 - 48 km SSE of Lata, Solomon Islands"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     165.8861,
+     -11.1575,
+     35
+    ]
+   },
+   "id": "us6000tzim"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "mag": 3.1,
+    "place": "254 km SSE of Perryville, Alaska",
+    "time": 1790912174683,
+    "updated": 1792474847040,
+    "tz": null,
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000u3i9",
+    "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000u3i9&format=geojson",
+    "felt": null,
+    "cdi": null,
+    "mmi": null,
+    "alert": null,
+    "status": "reviewed",
+    "tsunami": 0,
+    "sig": 148,
+    "net": "us",
+    "code": "6000u3i9",
+    "ids": ",aka2026tmjfad,us6000u3i9,",
+    "sources": ",ak,us,",
+    "types": ",origin,phase-data,",
+    "nst": 17,
+    "dmin": 2.462,
+    "rms": 1.15,
+    "gap": 254,
+    "magType": "ml",
+    "type": "earthquake",
+    "title": "M 3.1 - 254 km SSE of Perryville, Alaska"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -157.0716,
+     53.9579,
+     10
+    ]
+   },
+   "id": "us6000u3i9"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "mag": 2.7,
+    "place": "53 km NE of Nikolski, Alaska",
+    "time": 1790914289610,
+    "updated": 1792474471040,
+    "tz": null,
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000u3ia",
+    "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000u3ia&format=geojson",
+    "felt": null,
+    "cdi": null,
+    "mmi": null,
+    "alert": null,
+    "status": "reviewed",
+    "tsunami": 0,
+    "sig": 112,
+    "net": "us",
+    "code": "6000u3ia",
+    "ids": ",aka2026tmkjpa,us6000u3ia,",
+    "sources": ",ak,us,",
+    "types": ",origin,phase-data,",
+    "nst": 16,
+    "dmin": 0.126,
+    "rms": 0.18,
+    "gap": 176,
+    "magType": "ml",
+    "type": "earthquake",
+    "title": "M 2.7 - 53 km NE of Nikolski, Alaska"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -168.242,
+     53.24,
+     89.91
+    ]
+   },
+   "id": "us6000u3ia"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "mag": 4.8,
+    "place": "south of the Fiji Islands",
+    "time": 1790915227002,
+    "updated": 1793075127040,
+    "tz": null,
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000tyzi",
+    "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000tyzi&format=geojson",
+    "felt": null,
+    "cdi": null,
+    "mmi": null,
+    "alert": null,
+    "status": "reviewed",
+    "tsunami": 0,
+    "sig": 354,
+    "net": "us",
+    "code": "6000tyzi",
+    "ids": ",us6000tyzi,",
+    "sources": ",us,",
+    "types": ",origin,phase-data,",
+    "nst": 112,
+    "dmin": 5.41,
+    "rms": 0.84,
+    "gap": 88,
+    "magType": "mb",
+    "type": "earthquake",
+    "title": "M 4.8 - south of the Fiji Islands"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     178.7357,
+     -24.7083,
+     575.648
+    ]
+   },
+   "id": "us6000tyzi"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "mag": 5.1,
+    "place": "167 km ESE of Gizo, Solomon Islands",
+    "time": 1790916293243,
+    "updated": 1793076689040,
+    "tz": null,
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000tyzl",
+    "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000tyzl&format=geojson",
+    "felt": null,
+    "cdi": null,
+    "mmi": null,
+    "alert": null,
+    "status": "reviewed",
+    "tsunami": 0,
+    "sig": 400,
+    "net": "us",
+    "code": "6000tyzl",
+    "ids": ",us6000tyzl,",
+    "sources": ",us,",
+    "types": ",origin,phase-data,",
+    "nst": 104,
+    "dmin": 1.865,
+    "rms": 0.79,
+    "gap": 48,
+    "magType": "mb",
+    "type": "earthquake",
+    "title": "M 5.1 - 167 km ESE of Gizo, Solomon Islands"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     158.141,
+     -8.8914,
+     10
+    ]
+   },
+   "id": "us6000tyzl"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "mag": 4.8,
+    "place": "184 km WNW of Tobelo, Indonesia",
+    "time": 1790919538599,
+    "updated": 1794922252040,
+    "tz": null,
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000tyzt",
+    "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000tyzt&format=geojson",
+    "felt": null,
+    "cdi": null,
+    "mmi": null,
+    "alert": null,
+    "status": "reviewed",
+    "tsunami": 0,
+    "sig": 354,
+    "net": "us",
+    "code": "6000tyzt",
+    "ids": ",us6000tyzt,",
+    "sources": ",us,",
+    "types": ",origin,phase-data,",
+    "nst": 53,
+    "dmin": 4.609,
+    "rms": 1,
+    "gap": 93,
+    "magType": "mb",
+    "type": "earthquake",
+    "title": "M 4.8 - 184 km WNW of Tobelo, Indonesia"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     126.5619,
+     2.5353,
+     35
+    ]
+   },
+   "id": "us6000tyzt"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "mag": 3.8,
+    "place": "46 km SE of Adak, Alaska",
+    "time": 1790920981228,
+    "updated": 1794919730040,
+    "tz": null,
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000tz17",
+    "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000tz17&format=geojson",
+    "felt": null,
+    "cdi": null,
+    "mmi": 2.57,
+    "alert": null,
+    "status": "reviewed",
+    "tsunami": 0,
+    "sig": 222,
+    "net": "us",
+    "code": "6000tz17",
+    "ids": ",aka2026tmocjx,us6000tz17,",
+    "sources": ",ak,us,",
+    "types": ",origin,phase-data,shakemap,",
+    "nst": 33,
+    "dmin": 0.447,
+    "rms": 0.54,
+    "gap": 183,
+    "magType": "mb",
+    "type": "earthquake",
+    "title": "M 3.8 - 46 km SE of Adak, Alaska"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -176.1059,
+     51.6172,
+     54.926
+    ]
+   },
+   "id": "us6000tz17"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "mag": 4.6,
+    "place": "110 km NE of Ruteng, Indonesia",
+    "time": 1790923687337,
+    "updated": 1793283612040,
+    "tz": null,
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000tyzy",
+    "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000tyzy&format=geojson",
+    "felt": null,
+    "cdi": null,
+    "mmi": null,
+    "alert": null,
+    "status": "reviewed",
+    "tsunami": 0,
+    "sig": 326,
+    "net": "us",
+    "code": "6000tyzy",
+    "ids": ",us6000tyzy,",
+    "sources": ",us,",
+    "types": ",origin,phase-data,",
+    "nst": 21,
+    "dmin": 3.243,
+    "rms": 1.26,
+    "gap": 145,
+    "magType": "mb",
+    "type": "earthquake",
+    "title": "M 4.6 - 110 km NE of Ruteng, Indonesia"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     121.2027,
+     -7.9378,
+     10
+    ]
+   },
+   "id": "us6000tyzy"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "mag": 4.6,
+    "place": "110 km NE of Ruteng, Indonesia",
+    "time": 1790923747337,
+    "updated": 1790924947337,
+    "tz": null,
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000demo1",
+    "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000demo1&format=geojson",
+    "felt": null,
+    "cdi": null,
+    "mmi": null,
+    "alert": null,
+    "status": "automatic",
+    "tsunami": 0,
+    "sig": 326,
+    "net": "us",
+    "code": "6000demo1",
+    "ids": ",us6000demo1,",
+    "sources": ",us,",
+    "types": ",origin,phase-data,",
+    "nst": 21,
+    "dmin": 3.243,
+    "rms": 1.26,
+    "gap": 145,
+    "magType": "mb",
+    "type": "earthquake",
+    "title": "M 4.6 - 110 km NE of Ruteng, Indonesia"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     121.2027,
+     -7.9378,
+     10
+    ]
+   },
+   "id": "us6000demo1"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "mag": 2.7,
+    "place": "77 km SSE of Adak, Alaska",
+    "time": 1790923992913,
+    "updated": 1792450305047,
+    "tz": null,
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026tmpuam",
+    "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=aka2026tmpuam&format=geojson",
+    "felt": null,
+    "cdi": null,
+    "mmi": null,
+    "alert": null,
+    "status": "reviewed",
+    "tsunami": 0,
+    "sig": 112,
+    "net": "ak",
+    "code": "a2026tmpuam",
+    "ids": ",aka2026tmpuam,",
+    "sources": ",ak,",
+    "types": ",origin,phase-data,",
+    "nst": 10,
+    "dmin": 0.6,
+    "rms": 0.6,
+    "gap": 287,
+    "magType": "ml",
+    "type": "earthquake",
+    "title": "M 2.7 - 77 km SSE of Adak, Alaska"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -176.051,
+     51.275,
+     4
+    ]
+   },
+   "id": "aka2026tmpuam"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "mag": 4.8,
+    "place": "39 km SW of Cuyutlán, Mexico",
+    "time": 1790924016071,
+    "updated": 1794919490040,
+    "tz": null,
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000tyzx",
+    "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000tyzx&format=geojson",
+    "felt": 3,
+    "cdi": 4.5,
+    "mmi": null,
+    "alert": null,
+    "status": "reviewed",
+    "tsunami": 0,
+    "sig": 356,
+    "net": "us",
+    "code": "6000tyzx",
+    "ids": ",us6000tyzx,",
+    "sources": ",us,",
+    "types": ",dyfi,moment-tensor,origin,phase-data,",
+    "nst": 75,
+    "dmin": 3.112,
+    "rms": 1.06,
+    "gap": 191,
+    "magType": "mww",
+    "type": "earthquake",
+    "title": "M 4.8 - 39 km SW of Cuyutlán, Mexico"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -104.3702,
+     18.713,
+     35
+    ]
+   },
+   "id": "us6000tyzx"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "mag": 4.4,
+    "place": "186 km NE of Bitung, Indonesia",
+    "time": 1790927871917,
+    "updated": 1794658757040,
+    "tz": null,
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000u16m",
+    "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000u16m&format=geojson",
+    "felt": null,
+    "cdi": null,
+    "mmi": null,
+    "alert": null,
+    "status": "reviewed",
+    "tsunami": 0,
+    "sig": 298,
+    "net": "us",
+    "code": "6000u16m",
+    "ids": ",us6000u16m,",
+    "sources": ",us,",
+    "types": ",origin,phase-data,",
+    "nst": 24,
+    "dmin": 18.141,
+    "rms": 1.21,
+    "gap": 120,
+    "magType": "mb",
+    "type": "earthquake",
+    "title": "M 4.4 - 186 km NE of Bitung, Indonesia"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     126.4784,
+     2.4398,
+     53.189
+    ]
+   },
+   "id": "us6000u16m"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "mag": 4.3,
+    "place": "97 km NE of Ruteng, Indonesia",
+    "time": 1790930980643,
+    "updated": 1792133571040,
+    "tz": null,
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000u16p",
+    "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000u16p&format=geojson",
+    "felt": null,
+    "cdi": null,
+    "mmi": null,
+    "alert": null,
+    "status": "reviewed",
+    "tsunami": 0,
+    "sig": 284,
+    "net": "us",
+    "code": "6000u16p",
+    "ids": ",us6000u16p,",
+    "sources": ",us,",
+    "types": ",origin,phase-data,",
+    "nst": 12,
+    "dmin": 3.147,
+    "rms": 0.92,
+    "gap": 136,
+    "magType": "mb",
+    "type": "earthquake",
+    "title": "M 4.3 - 97 km NE of Ruteng, Indonesia"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     121.0102,
+     -7.9209,
+     10
+    ]
+   },
+   "id": "us6000u16p"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "mag": 2.97,
+    "place": "19 km W of Preston, Nevada",
+    "time": 1790932421051,
+    "updated": 1795964802040,
+    "tz": null,
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nn00925155",
+    "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=nn00925155&format=geojson",
+    "felt": null,
+    "cdi": null,
+    "mmi": null,
+    "alert": null,
+    "status": "reviewed",
+    "tsunami": 0,
+    "sig": 136,
+    "net": "nn",
+    "code": "00925155",
+    "ids": ",nn00925155,us6000tz0a,",
+    "sources": ",nn,us,",
+    "types": ",origin,phase-data,",
+    "nst": 7,
+    "dmin": 0.381,
+    "rms": 0.1629,
+    "gap": 196,
+    "magType": "ml",
+    "type": "earthquake",
+    "title": "M 3.0 - 19 km W of Preston, Nevada"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -115.2897,
+     38.9073,
+     3.4406
+    ]
+   },
+   "id": "nn00925155"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "mag": 2.7,
+    "place": "53 km NW of Toyah, Texas",
+    "time": 1790934196734,
+    "updated": 1793262647040,
+    "tz": null,
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/tx2026tjshuj",
+    "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=tx2026tjshuj&format=geojson",
+    "felt": null,
+    "cdi": null,
+    "mmi": null,
+    "alert": null,
+    "status": "reviewed",
+    "tsunami": 0,
+    "sig": 112,
+    "net": "tx",
+    "code": "2026tjshuj",
+    "ids": ",us6000tz0c,tx2026tjshuj,",
+    "sources": ",us,tx,",
+    "types": ",origin,phase-data,",
+    "nst": 58,
+    "dmin": 0.1,
+    "rms": 0.2,
+    "gap": 66,
+    "magType": "ml",
+    "type": "earthquake",
+    "title": "M 2.7 - 53 km NW of Toyah, Texas"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -104.215,
+     31.635,
+     5.2667
+    ]
+   },
+   "id": "tx2026tjshuj"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "mag": 2.6,
+    "place": "116 km E of Chignik, Alaska",
+    "time": 1790934777986,
+    "updated": 1793168703040,
+    "tz": null,
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026tmvtvv",
+    "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=aka2026tmvtvv&format=geojson",
+    "felt": null,
+    "cdi": null,
+    "mmi": null,
+    "alert": null,
+    "status": "reviewed",
+    "tsunami": 0,
+    "sig": 104,
+    "net": "ak",
+    "code": "a2026tmvtvv",
+    "ids": ",us6000tz0e,aka2026tmvtvv,",
+    "sources": ",us,ak,",
+    "types": ",origin,phase-data,",
+    "nst": 49,
+    "dmin": 0.8,
+    "rms": 0.5,
+    "gap": 119,
+    "magType": "ml",
+    "type": "earthquake",
+    "title": "M 2.6 - 116 km E of Chignik, Alaska"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -156.527,
+     56.424,
+     18.6
+    ]
+   },
+   "id": "aka2026tmvtvv"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "mag": 3.27,
+    "place": "9 km WSW of South Lake Tahoe, CA",
+    "time": 1790935211180,
+    "updated": 1793263612040,
+    "tz": null,
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75442791",
+    "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=nc75442791&format=geojson",
+    "felt": 543,
+    "cdi": 3.9,
+    "mmi": 3.576,
+    "alert": null,
+    "status": "reviewed",
+    "tsunami": 0,
+    "sig": 376,
+    "net": "nc",
+    "code": "75442791",
+    "ids": ",nc75442791,nn00925160,us6000tz0h,",
+    "sources": ",nc,nn,us,",
+    "types": ",dyfi,focal-mechanism,moment-tensor,nearby-cities,origin,phase-data,scitech-link,shakemap,",
+    "nst": 39,
+    "dmin": 0.06396,
+    "rms": 0.11,
+    "gap": 39,
+    "magType": "mw",
+    "type": "earthquake",
+    "title": "M 3.3 - 9 km WSW of South Lake Tahoe, CA"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -120.080666666667,
+     38.8935,
+     10.9
+    ]
+   },
+   "id": "nc75442791"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "mag": 4.3,
+    "place": "Banda Sea",
+    "time": 1790936026010,
+    "updated": 1793300738040,
+    "tz": null,
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000u16r",
+    "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000u16r&format=geojson",
+    "felt": null,
+    "cdi": null,
+    "mmi": null,
+    "alert": null,
+    "status": "reviewed",
+    "tsunami": 0,
+    "sig": 284,
+    "net": "us",
+    "code": "6000u16r",
+    "ids": ",us6000u16r,",
+    "sources": ",us,",
+    "types": ",origin,phase-data,",
+    "nst": 19,
+    "dmin": 6.02,
+    "rms": 0.79,
+    "gap": 121,
+    "magType": "mb",
+    "type": "earthquake",
+    "title": "M 4.3 - Banda Sea"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     130.0317,
+     -6.8845,
+     143.11
+    ]
+   },
+   "id": "us6000u16r"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "mag": 5,
+    "place": "61 km SW of Panguna, Papua New Guinea",
+    "time": 1790939653822,
+    "updated": 1792965651040,
+    "tz": null,
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000tz0x",
+    "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000tz0x&format=geojson",
+    "felt": null,
+    "cdi": null,
+    "mmi": null,
+    "alert": null,
+    "status": "reviewed",
+    "tsunami": 0,
+    "sig": 385,
+    "net": "us",
+    "code": "6000tz0x",
+    "ids": ",us6000tz0x,",
+    "sources": ",us,",
+    "types": ",origin,phase-data,",
+    "nst": 83,
+    "dmin": 3.744,
+    "rms": 0.83,
+    "gap": 63,
+    "magType": "mb",
+    "type": "earthquake",
+    "title": "M 5.0 - 61 km SW of Panguna, Papua New Guinea"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     155.0278,
+     -6.634,
+     35
+    ]
+   },
+   "id": "us6000tz0x"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "mag": 4.2,
+    "place": "4 km N of Santa Lucía Cotzumalguapa, Guatemala",
+    "time": 1790940915941,
+    "updated": 1792965521704,
+    "tz": null,
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000tz0z",
+    "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000tz0z&format=geojson",
+    "felt": 1,
+    "cdi": 2,
+    "mmi": null,
+    "alert": null,
+    "status": "reviewed",
+    "tsunami": 0,
+    "sig": 272,
+    "net": "us",
+    "code": "6000tz0z",
+    "ids": ",us6000tz0z,",
+    "sources": ",us,",
+    "types": ",dyfi,origin,phase-data,",
+    "nst": 44,
+    "dmin": 2.121,
+    "rms": 0.74,
+    "gap": 166,
+    "magType": "mb",
+    "type": "earthquake",
+    "title": "M 4.2 - 4 km N of Santa Lucía Cotzumalguapa, Guatemala"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -91.0166,
+     14.371,
+     119.952
+    ]
+   },
+   "id": "us6000tz0z"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "mag": 4.1,
+    "place": "117 km N of Saipan, Northern Mariana Islands",
+    "time": 1790942411143,
+    "updated": 1792777415040,
+    "tz": null,
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000u16t",
+    "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000u16t&format=geojson",
+    "felt": null,
+    "cdi": null,
+    "mmi": null,
+    "alert": null,
+    "status": "reviewed",
+    "tsunami": 0,
+    "sig": 259,
+    "net": "us",
+    "code": "6000u16t",
+    "ids": ",us6000u16t,",
+    "sources": ",us,",
+    "types": ",origin,phase-data,",
+    "nst": 28,
+    "dmin": 2.779,
+    "rms": 0.52,
+    "gap": 144,
+    "magType": "mb",
+    "type": "earthquake",
+    "title": "M 4.1 - 117 km N of Saipan, Northern Mariana Islands"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     145.6774,
+     16.2715,
+     176.444
+    ]
+   },
+   "id": "us6000u16t"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "mag": 3.13,
+    "place": "66 km NE of Punta Cana, Dominican Republic",
+    "time": 1790942772440,
+    "updated": 1792965267040,
+    "tz": null,
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71535328",
+    "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=pr71535328&format=geojson",
+    "felt": null,
+    "cdi": null,
+    "mmi": null,
+    "alert": null,
+    "status": "reviewed",
+    "tsunami": 0,
+    "sig": 151,
+    "net": "pr",
+    "code": "71535328",
+    "ids": ",us6000tz11,pr71535328,",
+    "sources": ",us,pr,",
+    "types": ",origin,phase-data,",
+    "nst": 14,
+    "dmin": 0.6342,
+    "rms": 0.44,
+    "gap": 212,
+    "magType": "md",
+    "type": "earthquake",
+    "title": "M 3.1 - 66 km NE of Punta Cana, Dominican Republic"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -67.9471666666667,
+     19,
+     7.94
+    ]
+   },
+   "id": "pr71535328"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "mag": 2.96,
+    "place": "68 km ENE of Punta Cana, Dominican Republic",
+    "time": 1790942859250,
+    "updated": 1792965024040,
+    "tz": null,
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr2026275000",
+    "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=pr2026275000&format=geojson",
+    "felt": null,
+    "cdi": null,
+    "mmi": null,
+    "alert": null,
+    "status": "reviewed",
+    "tsunami": 0,
+    "sig": 135,
+    "net": "pr",
+    "code": "2026275000",
+    "ids": ",us6000tz12,pr2026275000,",
+    "sources": ",us,pr,",
+    "types": ",origin,phase-data,",
+    "nst": 10,
+    "dmin": 0.6608,
+    "rms": 0.44,
+    "gap": 184,
+    "magType": "ml",
+    "type": "earthquake",
+    "title": "M 3.0 - 68 km ENE of Punta Cana, Dominican Republic"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -67.8431,
+     18.8971,
+     5
+    ]
+   },
+   "id": "pr2026275000"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "mag": 4.5,
+    "place": "121 km NW of Fangale’ounga, Tonga",
+    "time": 1790943807797,
+    "updated": 1792784010040,
+    "tz": null,
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000u16y",
+    "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000u16y&format=geojson",
+    "felt": null,
+    "cdi": null,
+    "mmi": null,
+    "alert": null,
+    "status": "reviewed",
+    "tsunami": 0,
+    "sig": 312,
+    "net": "us",
+    "code": "6000u16y",
+    "ids": ",us6000u16y,",
+    "sources": ",us,",
+    "types": ",origin,phase-data,",
+    "nst": 24,
+    "dmin": 4.992,
+    "rms": 0.58,
+    "gap": 78,
+    "magType": "mb",
+    "type": "earthquake",
+    "title": "M 4.5 - 121 km NW of Fangale’ounga, Tonga"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -175.2047,
+     -19.0377,
+     114.188
+    ]
+   },
+   "id": "us6000u16y"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "mag": 4.2,
+    "place": "Fiji region",
+    "time": 1790944488528,
+    "updated": 1792778680040,
+    "tz": null,
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000u16w",
+    "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000u16w&format=geojson",
+    "felt": null,
+    "cdi": null,
+    "mmi": null,
+    "alert": null,
+    "status": "reviewed",
+    "tsunami": 0,
+    "sig": 271,
+    "net": "us",
+    "code": "6000u16w",
+    "ids": ",us6000u16w,",
+    "sources": ",us,",
+    "types": ",origin,phase-data,",
+    "nst": 45,
+    "dmin": 4.437,
+    "rms": 0.85,
+    "gap": 128,
+    "magType": "mb",
+    "type": "earthquake",
+    "title": "M 4.2 - Fiji region"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -178.596,
+     -20.8712,
+     570.683
+    ]
+   },
+   "id": "us6000u16w"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "mag": 4,
+    "place": "75 km NNE of Ruteng, Indonesia",
+    "time": 1790944968994,
+    "updated": 1793048594040,
+    "tz": null,
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000u16z",
+    "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000u16z&format=geojson",
+    "felt": null,
+    "cdi": null,
+    "mmi": null,
+    "alert": null,
+    "status": "reviewed",
+    "tsunami": 0,
+    "sig": 246,
+    "net": "us",
+    "code": "6000u16z",
+    "ids": ",us6000u16z,",
+    "sources": ",us,",
+    "types": ",origin,phase-data,",
+    "nst": 16,
+    "dmin": 3.155,
+    "rms": 0.99,
+    "gap": 126,
+    "magType": "mb",
+    "type": "earthquake",
+    "title": "M 4.0 - 75 km NNE of Ruteng, Indonesia"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.7966,
+     -8.0128,
+     10
+    ]
+   },
+   "id": "us6000u16z"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "mag": 4,
+    "place": "Pagan region, Northern Mariana Islands",
+    "time": 1790945482014,
+    "updated": 1793048945040,
+    "tz": null,
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000u170",
+    "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000u170&format=geojson",
+    "felt": null,
+    "cdi": null,
+    "mmi": null,
+    "alert": null,
+    "status": "reviewed",
+    "tsunami": 0,
+    "sig": 246,
+    "net": "us",
+    "code": "6000u170",
+    "ids": ",us6000u170,",
+    "sources": ",us,",
+    "types": ",origin,phase-data,",
+    "nst": 20,
+    "dmin": 18.246,
+    "rms": 0.37,
+    "gap": 147,
+    "magType": "mb",
+    "type": "earthquake",
+    "title": "M 4.0 - Pagan region, Northern Mariana Islands"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     145.5506,
+     18.7948,
+     259.985
+    ]
+   },
+   "id": "us6000u170"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "mag": 3.28,
+    "place": "65 km NE of Punta Cana, Dominican Republic",
+    "time": 1790947741410,
+    "updated": 1794425881040,
+    "tz": null,
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71535348",
+    "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=pr71535348&format=geojson",
+    "felt": null,
+    "cdi": null,
+    "mmi": null,
+    "alert": null,
+    "status": "reviewed",
+    "tsunami": 0,
+    "sig": 166,
+    "net": "pr",
+    "code": "71535348",
+    "ids": ",us6000tz19,pr71535348,",
+    "sources": ",us,pr,",
+    "types": ",origin,phase-data,",
+    "nst": 16,
+    "dmin": 0.6197,
+    "rms": 0.56,
+    "gap": 178,
+    "magType": "md",
+    "type": "earthquake",
+    "title": "M 3.3 - 65 km NE of Punta Cana, Dominican Republic"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -67.9175,
+     18.954,
+     31.57
+    ]
+   },
+   "id": "pr71535348"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "mag": 4.5,
+    "place": "6 km NE of Inglewood, New Zealand",
+    "time": 1790949435927,
+    "updated": 1794426255040,
+    "tz": null,
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000tz1c",
+    "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000tz1c&format=geojson",
+    "felt": 12,
+    "cdi": 5.3,
+    "mmi": 5.298,
+    "alert": "green",
+    "status": "reviewed",
+    "tsunami": 0,
+    "sig": 318,
+    "net": "us",
+    "code": "6000tz1c",
+    "ids": ",us6000tz1c,",
+    "sources": ",us,",
+    "types": ",dyfi,ground-failure,losspager,moment-tensor,origin,phase-data,shakemap,",
+    "nst": 29,
+    "dmin": 0.405,
+    "rms": 0.92,
+    "gap": 54,
+    "magType": "mwr",
+    "type": "earthquake",
+    "title": "M 4.5 - 6 km NE of Inglewood, New Zealand"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     174.2372,
+     -39.1227,
+     10
+    ]
+   },
+   "id": "us6000tz1c"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "mag": 2.5,
+    "place": "64 km ESE of Denali National Park, Alaska",
+    "time": 1790951463918,
+    "updated": 1793022588040,
+    "tz": null,
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026tnfazg",
+    "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=aka2026tnfazg&format=geojson",
+    "felt": null,
+    "cdi": null,
+    "mmi": null,
+    "alert": null,
+    "status": "reviewed",
+    "tsunami": 0,
+    "sig": 96,
+    "net": "ak",
+    "code": "a2026tnfazg",
+    "ids": ",us6000tz1g,aka2026tnfazg,",
+    "sources": ",us,ak,",
+    "types": ",origin,phase-data,",
+    "nst": 97,
+    "dmin": 0.3,
+    "rms": 0.7,
+    "gap": 19,
+    "magType": "ml",
+    "type": "earthquake",
+    "title": "M 2.5 - 64 km ESE of Denali National Park, Alaska"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -150.572,
+     63.286,
+     132.3
+    ]
+   },
+   "id": "aka2026tnfazg"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "mag": 3,
+    "place": "105 km ESE of Akutan, Alaska",
+    "time": 1790953149731,
+    "updated": 1793022647040,
+    "tz": null,
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000u3re",
+    "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000u3re&format=geojson",
+    "felt": null,
+    "cdi": null,
+    "mmi": null,
+    "alert": null,
+    "status": "reviewed",
+    "tsunami": 0,
+    "sig": 138,
+    "net": "us",
+    "code": "6000u3re",
+    "ids": ",aka2026tnfzhh,us6000u3re,",
+    "sources": ",ak,us,",
+    "types": ",origin,phase-data,",
+    "nst": 27,
+    "dmin": 0.655,
+    "rms": 1.17,
+    "gap": 208,
+    "magType": "ml",
+    "type": "earthquake",
+    "title": "M 3.0 - 105 km ESE of Akutan, Alaska"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -164.2348,
+     53.8518,
+     35
+    ]
+   },
+   "id": "us6000u3re"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "mag": 4.8,
+    "place": "78 km WSW of San Nicolas, Philippines",
+    "time": 1790953819741,
+    "updated": 1792184367040,
+    "tz": null,
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000tz1q",
+    "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000tz1q&format=geojson",
+    "felt": null,
+    "cdi": null,
+    "mmi": null,
+    "alert": null,
+    "status": "reviewed",
+    "tsunami": 0,
+    "sig": 354,
+    "net": "us",
+    "code": "6000tz1q",
+    "ids": ",us6000tz1q,",
+    "sources": ",us,",
+    "types": ",origin,phase-data,",
+    "nst": 38,
+    "dmin": 8.329,
+    "rms": 0.87,
+    "gap": 120,
+    "magType": "mb",
+    "type": "earthquake",
+    "title": "M 4.8 - 78 km WSW of San Nicolas, Philippines"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     119.4496,
+     14.5886,
+     10
+    ]
+   },
+   "id": "us6000tz1q"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "mag": 4.5,
+    "place": "3 km ENE of Chalandrítsa, Greece",
+    "time": 1790954802526,
+    "updated": 1792184460040,
+    "tz": null,
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000tz1r",
+    "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000tz1r&format=geojson",
+    "felt": null,
+    "cdi": null,
+    "mmi": null,
+    "alert": null,
+    "status": "reviewed",
+    "tsunami": 0,
+    "sig": 312,
+    "net": "us",
+    "code": "6000tz1r",
+    "ids": ",us6000tz1r,",
+    "sources": ",us,",
+    "types": ",origin,phase-data,",
+    "nst": 43,
+    "dmin": 0.943,
+    "rms": 0.83,
+    "gap": 55,
+    "magType": "mb",
+    "type": "earthquake",
+    "title": "M 4.5 - 3 km ENE of Chalandrítsa, Greece"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.8157,
+     38.1196,
+     10
+    ]
+   },
+   "id": "us6000tz1r"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "mag": 4.7,
+    "place": "5 km NNW of Korumburra, Australia",
+    "time": 1790956899602,
+    "updated": 1793106379483,
+    "tz": null,
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000tz1y",
+    "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000tz1y&format=geojson",
+    "felt": 758,
+    "cdi": 5.4,
+    "mmi": 5.856,
+    "alert": "green",
+    "status": "reviewed",
+    "tsunami": 0,
+    "sig": 749,
+    "net": "us",
+    "code": "6000tz1y",
+    "ids": ",us6000tz1y,",
+    "sources": ",us,",
+    "types": ",dyfi,ground-failure,losspager,origin,phase-data,shakemap,",
+    "nst": 31,
+    "dmin": 0.85,
+    "rms": 0.65,
+    "gap": 62,
+    "magType": "mb",
+    "type": "earthquake",
+    "title": "M 4.7 - 5 km NNW of Korumburra, Australia"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     145.8076,
+     -38.3847,
+     10
+    ]
+   },
+   "id": "us6000tz1y"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "mag": 4.6,
+    "place": "26 km ESE of Petropavlovsk-Kamchatsky, Russia",
+    "time": 1790956930140,
+    "updated": 1792184711040,
+    "tz": null,
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000tz20",
+    "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000tz20&format=geojson",
+    "felt": null,
+    "cdi": null,
+    "mmi": null,
+    "alert": null,
+    "status": "reviewed",
+    "tsunami": 0,
+    "sig": 326,
+    "net": "us",
+    "code": "6000tz20",
+    "ids": ",us6000tz20,",
+    "sources": ",us,",
+    "types": ",origin,phase-data,",
+    "nst": 70,
+    "dmin": 0.214,
+    "rms": 0.83,
+    "gap": 101,
+    "magType": "mb",
+    "type": "earthquake",
+    "title": "M 4.6 - 26 km ESE of Petropavlovsk-Kamchatsky, Russia"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     158.9859,
+     52.9553,
+     98.469
+    ]
+   },
+   "id": "us6000tz20"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "mag": 5,
+    "place": "22 km SSE of Güiria, Venezuela",
+    "time": 1790958684505,
+    "updated": 1792185852244,
+    "tz": null,
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000tz5h",
+    "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000tz5h&format=geojson",
+    "felt": 1,
+    "cdi": 2.7,
+    "mmi": null,
+    "alert": null,
+    "status": "reviewed",
+    "tsunami": 0,
+    "sig": 385,
+    "net": "us",
+    "code": "6000tz5h",
+    "ids": ",us6000tz5h,",
+    "sources": ",us,",
+    "types": ",dyfi,origin,phase-data,",
+    "nst": 83,
+    "dmin": 0.612,
+    "rms": 0.88,
+    "gap": 76,
+    "magType": "mb",
+    "type": "earthquake",
+    "title": "M 5.0 - 22 km SSE of Güiria, Venezuela"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -62.2335,
+     10.3838,
+     10
+    ]
+   },
+   "id": "us6000tz5h"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "mag": 5.7,
+    "place": "152 km SE of Vilyuchinsk, Russia",
+    "time": 1790958879331,
+    "updated": 1792186737477,
+    "tz": null,
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000tz62",
+    "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000tz62&format=geojson",
+    "felt": null,
+    "cdi": null,
+    "mmi": 3.7,
+    "alert": "green",
+    "status": "reviewed",
+    "tsunami": 0,
+    "sig": 500,
+    "net": "us",
+    "code": "6000tz62",
+    "ids": ",usauto6000tz62,attmagps,us6000tz62,",
+    "sources": ",usauto,at,us,",
+    "types": ",internal-moment-tensor,internal-origin,losspager,moment-tensor,origin,phase-data,shakemap,",
+    "nst": 133,
+    "dmin": 1.377,
+    "rms": 1.02,
+    "gap": 43,
+    "magType": "mww",
+    "type": "earthquake",
+    "title": "M 5.7 - 152 km SE of Vilyuchinsk, Russia"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     159.6705,
+     51.798,
+     17
+    ]
+   },
+   "id": "us6000tz62"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "mag": 4.5,
+    "place": "182 km SSE of Vilyuchinsk, Russia",
+    "time": 1790959813031,
+    "updated": 1792246265040,
+    "tz": null,
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000u173",
+    "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000u173&format=geojson",
+    "felt": null,
+    "cdi": null,
+    "mmi": null,
+    "alert": null,
+    "status": "reviewed",
+    "tsunami": 0,
+    "sig": 312,
+    "net": "us",
+    "code": "6000u173",
+    "ids": ",us6000u173,",
+    "sources": ",us,",
+    "types": ",origin,phase-data,",
+    "nst": 24,
+    "dmin": 1.668,
+    "rms": 1.04,
+    "gap": 137,
+    "magType": "mb",
+    "type": "earthquake",
+    "title": "M 4.5 - 182 km SSE of Vilyuchinsk, Russia"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     159.6079,
+     51.4649,
+     10
+    ]
+   },
+   "id": "us6000u173"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "mag": 4.5,
+    "place": "58 km S of Mawlaik, Burma (Myanmar)",
+    "time": 1790960133845,
+    "updated": 1792247718040,
+    "tz": null,
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000tz6z",
+    "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000tz6z&format=geojson",
+    "felt": null,
+    "cdi": null,
+    "mmi": null,
+    "alert": null,
+    "status": "reviewed",
+    "tsunami": 0,
+    "sig": 312,
+    "net": "us",
+    "code": "6000tz6z",
+    "ids": ",us6000tz6z,",
+    "sources": ",us,",
+    "types": ",origin,phase-data,",
+    "nst": 44,
+    "dmin": 1.953,
+    "rms": 0.48,
+    "gap": 68,
+    "magType": "mb",
+    "type": "earthquake",
+    "title": "M 4.5 - 58 km S of Mawlaik, Burma (Myanmar)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     94.4239,
+     23.1139,
+     106.733
+    ]
+   },
+   "id": "us6000tz6z"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "mag": 3.2,
+    "place": "8 km E of Nyora, Australia",
+    "time": 1790960193890,
+    "updated": 1794428797040,
+    "tz": null,
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000tzaj",
+    "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000tzaj&format=geojson",
+    "felt": null,
+    "cdi": null,
+    "mmi": null,
+    "alert": null,
+    "status": "reviewed",
+    "tsunami": 0,
+    "sig": 158,
+    "net": "us",
+    "code": "6000tzaj",
+    "ids": ",us6000tzaj,",
+    "sources": ",us,",
+    "types": ",impact-text,origin,phase-data,",
+    "nst": 6,
+    "dmin": 0.804,
+    "rms": 0.13,
+    "gap": 136,
+    "magType": "ml",
+    "type": "earthquake",
+    "title": "M 3.2 - 8 km E of Nyora, Australia"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     145.7682,
+     -38.3461,
+     10.781
+    ]
+   },
+   "id": "us6000tzaj"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "mag": 4.6,
+    "place": "194 km SSE of Vilyuchinsk, Russia",
+    "time": 1790960247742,
+    "updated": 1792248942040,
+    "tz": null,
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000u174",
+    "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000u174&format=geojson",
+    "felt": null,
+    "cdi": null,
+    "mmi": null,
+    "alert": null,
+    "status": "reviewed",
+    "tsunami": 0,
+    "sig": 326,
+    "net": "us",
+    "code": "6000u174",
+    "ids": ",us6000u174,",
+    "sources": ",us,",
+    "types": ",origin,phase-data,",
+    "nst": 20,
+    "dmin": 1.799,
+    "rms": 0.76,
+    "gap": 230,
+    "magType": "mb",
+    "type": "earthquake",
+    "title": "M 4.6 - 194 km SSE of Vilyuchinsk, Russia"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     159.3384,
+     51.2777,
+     10
+    ]
+   },
+   "id": "us6000u174"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "mag": 4.2,
+    "place": "225 km SE of Vilyuchinsk, Russia",
+    "time": 1790960707996,
+    "updated": 1792310744040,
+    "tz": null,
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000u175",
+    "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000u175&format=geojson",
+    "felt": null,
+    "cdi": null,
+    "mmi": null,
+    "alert": null,
+    "status": "reviewed",
+    "tsunami": 0,
+    "sig": 271,
+    "net": "us",
+    "code": "6000u175",
+    "ids": ",us6000u175,",
+    "sources": ",us,",
+    "types": ",origin,phase-data,",
+    "nst": 29,
+    "dmin": 2.021,
+    "rms": 0.53,
+    "gap": 182,
+    "magType": "mb",
+    "type": "earthquake",
+    "title": "M 4.2 - 225 km SE of Vilyuchinsk, Russia"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     160.3487,
+     51.2966,
+     10
+    ]
+   },
+   "id": "us6000u175"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "mag": 2.6,
+    "place": "16 km ESE of Pearsall, Texas",
+    "time": 1790961925792,
+    "updated": 1794636580040,
+    "tz": null,
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/tx2026tkhqaz",
+    "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=tx2026tkhqaz&format=geojson",
+    "felt": null,
+    "cdi": null,
+    "mmi": null,
+    "alert": null,
+    "status": "reviewed",
+    "tsunami": 0,
+    "sig": 104,
+    "net": "tx",
+    "code": "2026tkhqaz",
+    "ids": ",us6000tzsl,tx2026tkhqaz,",
+    "sources": ",us,tx,",
+    "types": ",origin,phase-data,",
+    "nst": 27,
+    "dmin": 0.2,
+    "rms": 0.3,
+    "gap": 88,
+    "magType": "ml",
+    "type": "earthquake",
+    "title": "M 2.6 - 16 km ESE of Pearsall, Texas"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -98.938,
+     28.836,
+     7.2808
+    ]
+   },
+   "id": "tx2026tkhqaz"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "mag": 4.3,
+    "place": "32 km NNW of Valparaíso, Chile",
+    "time": 1790962098566,
+    "updated": 1792315858943,
+    "tz": null,
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000tz75",
+    "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000tz75&format=geojson",
+    "felt": 3,
+    "cdi": 3.1,
+    "mmi": null,
+    "alert": null,
+    "status": "reviewed",
+    "tsunami": 0,
+    "sig": 285,
+    "net": "us",
+    "code": "6000tz75",
+    "ids": ",us6000tz75,",
+    "sources": ",us,",
+    "types": ",dyfi,moment-tensor,origin,phase-data,",
+    "nst": 37,
+    "dmin": 0.272,
+    "rms": 0.76,
+    "gap": 146,
+    "magType": "mwr",
+    "type": "earthquake",
+    "title": "M 4.3 - 32 km NNW of Valparaíso, Chile"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -71.7298,
+     -32.759,
+     31.319
+    ]
+   },
+   "id": "us6000tz75"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "mag": 3.49,
+    "place": "5 km WSW of Volcano, Hawaii",
+    "time": 1790963758410,
+    "updated": 1792308909613,
+    "tz": null,
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/hv75048472",
+    "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=hv75048472&format=geojson",
+    "felt": 40,
+    "cdi": 3.4,
+    "mmi": 4.342,
+    "alert": null,
+    "status": "reviewed",
+    "tsunami": 0,
+    "sig": 201,
+    "net": "hv",
+    "code": "75048472",
+    "ids": ",hv75048472,us6000tz78,",
+    "sources": ",hv,us,",
+    "types": ",dyfi,origin,phase-data,shakemap,",
+    "nst": 49,
+    "dmin": 0.00527,
+    "rms": 0.11,
+    "gap": 36,
+    "magType": "ml",
+    "type": "earthquake",
+    "title": "M 3.5 - 5 km WSW of Volcano, Hawaii"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -155.279,
+     19.4155,
+     0.3
+    ]
+   },
+   "id": "hv75048472"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "mag": 2.8,
+    "place": "100 km SSW of Unalaska, Alaska",
+    "time": 1790964308616,
+    "updated": 1792545368129,
+    "tz": null,
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026tnmepl",
+    "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=aka2026tnmepl&format=geojson",
+    "felt": null,
+    "cdi": null,
+    "mmi": null,
+    "alert": null,
+    "status": "reviewed",
+    "tsunami": 0,
+    "sig": 121,
+    "net": "ak",
+    "code": "a2026tnmepl",
+    "ids": ",aka2026tnmepl,",
+    "sources": ",ak,",
+    "types": ",origin,phase-data,",
+    "nst": 23,
+    "dmin": 0.7,
+    "rms": 0.6,
+    "gap": 236,
+    "magType": "ml",
+    "type": "earthquake",
+    "title": "M 2.8 - 100 km SSW of Unalaska, Alaska"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -167.012,
+     53.019,
+     28.2
+    ]
+   },
+   "id": "aka2026tnmepl"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "mag": 5,
+    "place": "173 km SSE of Vilyuchinsk, Russia",
+    "time": 1790965520937,
+    "updated": 1792315964040,
+    "tz": null,
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000tz7b",
+    "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000tz7b&format=geojson",
+    "felt": null,
+    "cdi": null,
+    "mmi": null,
+    "alert": null,
+    "status": "reviewed",
+    "tsunami": 0,
+    "sig": 385,
+    "net": "us",
+    "code": "6000tz7b",
+    "ids": ",us6000tz7b,",
+    "sources": ",us,",
+    "types": ",origin,phase-data,",
+    "nst": 103,
+    "dmin": 1.573,
+    "rms": 0.66,
+    "gap": 126,
+    "magType": "mb",
+    "type": "earthquake",
+    "title": "M 5.0 - 173 km SSE of Vilyuchinsk, Russia"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     159.7723,
+     51.6115,
+     10
+    ]
+   },
+   "id": "us6000tz7b"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "mag": 4.5,
+    "place": "228 km SSE of Vilyuchinsk, Russia",
+    "time": 1790968301972,
+    "updated": 1793133518040,
+    "tz": null,
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000u17a",
+    "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000u17a&format=geojson",
+    "felt": null,
+    "cdi": null,
+    "mmi": null,
+    "alert": null,
+    "status": "reviewed",
+    "tsunami": 0,
+    "sig": 312,
+    "net": "us",
+    "code": "6000u17a",
+    "ids": ",us6000u17a,",
+    "sources": ",us,",
+    "types": ",origin,phase-data,",
+    "nst": 12,
+    "dmin": 2.057,
+    "rms": 0.46,
+    "gap": 227,
+    "magType": "mb",
+    "type": "earthquake",
+    "title": "M 4.5 - 228 km SSE of Vilyuchinsk, Russia"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     160.1785,
+     51.1972,
+     10
+    ]
+   },
+   "id": "us6000u17a"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "mag": 2.8,
+    "place": "64 km SE of Adak, Alaska",
+    "time": 1790968325957,
+    "updated": 1793134218040,
+    "tz": null,
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000u3w9",
+    "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000u3w9&format=geojson",
+    "felt": null,
+    "cdi": null,
+    "mmi": null,
+    "alert": null,
+    "status": "reviewed",
+    "tsunami": 0,
+    "sig": 121,
+    "net": "us",
+    "code": "6000u3w9",
+    "ids": ",aka2026tnokqs,us6000u3w9,",
+    "sources": ",ak,us,",
+    "types": ",origin,phase-data,",
+    "nst": 22,
+    "dmin": 0.482,
+    "rms": 0.77,
+    "gap": 214,
+    "magType": "ml",
+    "type": "earthquake",
+    "title": "M 2.8 - 64 km SE of Adak, Alaska"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -175.9917,
+     51.4548,
+     35
+    ]
+   },
+   "id": "us6000u3w9"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "mag": 4.4,
+    "place": "Kermadec Islands region",
+    "time": 1790970200965,
+    "updated": 1793134974040,
+    "tz": null,
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000tz7t",
+    "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000tz7t&format=geojson",
+    "felt": null,
+    "cdi": null,
+    "mmi": null,
+    "alert": null,
+    "status": "reviewed",
+    "tsunami": 0,
+    "sig": 298,
+    "net": "us",
+    "code": "6000tz7t",
+    "ids": ",us6000tz7t,",
+    "sources": ",us,",
+    "types": ",origin,phase-data,",
+    "nst": 66,
+    "dmin": 2.151,
+    "rms": 0.57,
+    "gap": 51,
+    "magType": "mb",
+    "type": "earthquake",
+    "title": "M 4.4 - Kermadec Islands region"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     179.9668,
+     -30.3817,
+     433.722
+    ]
+   },
+   "id": "us6000tz7t"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "mag": 4.5,
+    "place": "155 km SW of Merizo Village, Guam",
+    "time": 1790970999697,
+    "updated": 1794411688040,
+    "tz": null,
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000u17c",
+    "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000u17c&format=geojson",
+    "felt": null,
+    "cdi": null,
+    "mmi": null,
+    "alert": null,
+    "status": "reviewed",
+    "tsunami": 0,
+    "sig": 312,
+    "net": "us",
+    "code": "6000u17c",
+    "ids": ",us6000u17c,",
+    "sources": ",us,",
+    "types": ",origin,phase-data,",
+    "nst": 37,
+    "dmin": 1.77,
+    "rms": 0.81,
+    "gap": 125,
+    "magType": "mb",
+    "type": "earthquake",
+    "title": "M 4.5 - 155 km SW of Merizo Village, Guam"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     143.7635,
+     12.176,
+     14.485
+    ]
+   },
+   "id": "us6000u17c"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "mag": 4.4,
+    "place": "195 km ENE of Lospalos, Timor Leste",
+    "time": 1790971324878,
+    "updated": 1793137052040,
+    "tz": null,
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000u17e",
+    "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000u17e&format=geojson",
+    "felt": null,
+    "cdi": null,
+    "mmi": null,
+    "alert": null,
+    "status": "reviewed",
+    "tsunami": 0,
+    "sig": 298,
+    "net": "us",
+    "code": "6000u17e",
+    "ids": ",us6000u17e,",
+    "sources": ",us,",
+    "types": ",origin,phase-data,",
+    "nst": 25,
+    "dmin": 5.44,
+    "rms": 0.73,
+    "gap": 60,
+    "magType": "mb",
+    "type": "earthquake",
+    "title": "M 4.4 - 195 km ENE of Lospalos, Timor Leste"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     128.4801,
+     -7.5542,
+     137.727
+    ]
+   },
+   "id": "us6000u17e"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "mag": 4.6,
+    "place": "183 km SE of Vilyuchinsk, Russia",
+    "time": 1790971632911,
+    "updated": 1793138237040,
+    "tz": null,
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000u17d",
+    "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000u17d&format=geojson",
+    "felt": null,
+    "cdi": null,
+    "mmi": null,
+    "alert": null,
+    "status": "reviewed",
+    "tsunami": 0,
+    "sig": 326,
+    "net": "us",
+    "code": "6000u17d",
+    "ids": ",us6000u17d,",
+    "sources": ",us,",
+    "types": ",origin,phase-data,",
+    "nst": 28,
+    "dmin": 1.652,
+    "rms": 0.98,
+    "gap": 170,
+    "magType": "mb",
+    "type": "earthquake",
+    "title": "M 4.6 - 183 km SE of Vilyuchinsk, Russia"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     159.9355,
+     51.5741,
+     10
+    ]
+   },
+   "id": "us6000u17d"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "mag": 4.1,
+    "place": "167 km E of Ozernovskiy, Russia",
+    "time": 1790972549440,
+    "updated": 1794411504040,
+    "tz": null,
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000u17f",
+    "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000u17f&format=geojson",
+    "felt": null,
+    "cdi": null,
+    "mmi": null,
+    "alert": null,
+    "status": "reviewed",
+    "tsunami": 0,
+    "sig": 259,
+    "net": "us",
+    "code": "6000u17f",
+    "ids": ",us6000u17f,",
+    "sources": ",us,",
+    "types": ",origin,phase-data,",
+    "nst": 15,
+    "dmin": 1.776,
+    "rms": 0.6,
+    "gap": 235,
+    "magType": "mb",
+    "type": "earthquake",
+    "title": "M 4.1 - 167 km E of Ozernovskiy, Russia"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     158.8731,
+     51.2557,
+     35
+    ]
+   },
+   "id": "us6000u17f"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "mag": 4.9,
+    "place": "150 km SSE of Vilyuchinsk, Russia",
+    "time": 1790972731323,
+    "updated": 1796069155448,
+    "tz": null,
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000tz8a",
+    "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000tz8a&format=geojson",
+    "felt": null,
+    "cdi": null,
+    "mmi": null,
+    "alert": null,
+    "status": "reviewed",
+    "tsunami": 0,
+    "sig": 369,
+    "net": "us",
+    "code": "6000tz8a",
+    "ids": ",us6000tz8a,",
+    "sources": ",us,",
+    "types": ",origin,phase-data,",
+    "nst": 164,
+    "dmin": 1.38,
+    "rms": 0.79,
+    "gap": 130,
+    "magType": "mww",
+    "type": "earthquake",
+    "title": "M 4.9 - 150 km SSE of Vilyuchinsk, Russia"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     159.4023,
+     51.7245,
+     58.609
+    ]
+   },
+   "id": "us6000tz8a"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "mag": 4.6,
+    "place": "71 km ESE of Kokopo, Papua New Guinea",
+    "time": 1790972760563,
+    "updated": 1793206956040,
+    "tz": null,
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000tz8b",
+    "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000tz8b&format=geojson",
+    "felt": null,
+    "cdi": null,
+    "mmi": null,
+    "alert": null,
+    "status": "reviewed",
+    "tsunami": 0,
+    "sig": 326,
+    "net": "us",
+    "code": "6000tz8b",
+    "ids": ",us6000tz8b,",
+    "sources": ",us,",
+    "types": ",origin,phase-data,",
+    "nst": 57,
+    "dmin": 0.802,
+    "rms": 0.79,
+    "gap": 94,
+    "magType": "mb",
+    "type": "earthquake",
+    "title": "M 4.6 - 71 km ESE of Kokopo, Papua New Guinea"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     152.8565,
+     -4.6014,
+     66.682
+    ]
+   },
+   "id": "us6000tz8b"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "mag": 4.9,
+    "place": "181 km SSE of Vilyuchinsk, Russia",
+    "time": 1790972847895,
+    "updated": 1793208473040,
+    "tz": null,
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000tz8c",
+    "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000tz8c&format=geojson",
+    "felt": null,
+    "cdi": null,
+    "mmi": null,
+    "alert": null,
+    "status": "reviewed",
+    "tsunami": 0,
+    "sig": 369,
+    "net": "us",
+    "code": "6000tz8c",
+    "ids": ",us6000tz8c,",
+    "sources": ",us,",
+    "types": ",origin,phase-data,",
+    "nst": 115,
+    "dmin": 1.651,
+    "rms": 0.9,
+    "gap": 133,
+    "magType": "mb",
+    "type": "earthquake",
+    "title": "M 4.9 - 181 km SSE of Vilyuchinsk, Russia"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     159.6948,
+     51.5045,
+     10
+    ]
+   },
+   "id": "us6000tz8c"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "mag": 4.5,
+    "place": "90 km E of Noda, Japan",
+    "time": 1790973296764,
+    "updated": 1793210209040,
+    "tz": null,
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000tz8f",
+    "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000tz8f&format=geojson",
+    "felt": null,
+    "cdi": null,
+    "mmi": null,
+    "alert": null,
+    "status": "reviewed",
+    "tsunami": 0,
+    "sig": 312,
+    "net": "us",
+    "code": "6000tz8f",
+    "ids": ",us6000tz8f,",
+    "sources": ",us,",
+    "types": ",origin,phase-data,",
+    "nst": 69,
+    "dmin": 1.562,
+    "rms": 1.15,
+    "gap": 80,
+    "magType": "mb",
+    "type": "earthquake",
+    "title": "M 4.5 - 90 km E of Noda, Japan"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     142.8711,
+     40.0539,
+     49.899
+    ]
+   },
+   "id": "us6000tz8f"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "mag": 4.6,
+    "place": "58 km SSW of Vilyuchinsk, Russia",
+    "time": 1790973468654,
+    "updated": 1794411170040,
+    "tz": null,
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000tz8g",
+    "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000tz8g&format=geojson",
+    "felt": null,
+    "cdi": null,
+    "mmi": null,
+    "alert": null,
+    "status": "reviewed",
+    "tsunami": 0,
+    "sig": 326,
+    "net": "us",
+    "code": "6000tz8g",
+    "ids": ",us6000tz8g,",
+    "sources": ",us,",
+    "types": ",origin,phase-data,",
+    "nst": 67,
+    "dmin": 0.675,
+    "rms": 0.68,
+    "gap": 95,
+    "magType": "mb",
+    "type": "earthquake",
+    "title": "M 4.6 - 58 km SSW of Vilyuchinsk, Russia"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     158.076,
+     52.4465,
+     82.446
+    ]
+   },
+   "id": "us6000tz8g"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "mag": 4.6,
+    "place": "66 km S of Vilyuchinsk, Russia",
+    "time": 1790973499136,
+    "updated": 1794411102040,
+    "tz": null,
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000tzd5",
+    "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000tzd5&format=geojson",
+    "felt": null,
+    "cdi": null,
+    "mmi": null,
+    "alert": null,
+    "status": "reviewed",
+    "tsunami": 0,
+    "sig": 326,
+    "net": "us",
+    "code": "6000tzd5",
+    "ids": ",us6000tzd5,",
+    "sources": ",us,",
+    "types": ",origin,phase-data,",
+    "nst": 86,
+    "dmin": 0.711,
+    "rms": 0.63,
+    "gap": 132,
+    "magType": "mb",
+    "type": "earthquake",
+    "title": "M 4.6 - 66 km S of Vilyuchinsk, Russia"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     158.3475,
+     52.3381,
+     79.101
+    ]
+   },
+   "id": "us6000tzd5"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "mag": 4.5,
+    "place": "203 km SSE of Vilyuchinsk, Russia",
+    "time": 1790973965296,
+    "updated": 1793213048040,
+    "tz": null,
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000u17h",
+    "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000u17h&format=geojson",
+    "felt": null,
+    "cdi": null,
+    "mmi": null,
+    "alert": null,
+    "status": "reviewed",
+    "tsunami": 0,
+    "sig": 312,
+    "net": "us",
+    "code": "6000u17h",
+    "ids": ",us6000u17h,",
+    "sources": ",us,",
+    "types": ",origin,phase-data,",
+    "nst": 11,
+    "dmin": 1.856,
+    "rms": 0.77,
+    "gap": 180,
+    "magType": "mb",
+    "type": "earthquake",
+    "title": "M 4.5 - 203 km SSE of Vilyuchinsk, Russia"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     159.7758,
+     51.3043,
+     10
+    ]
+   },
+   "id": "us6000u17h"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "mag": 2.5,
+    "place": "75 km SE of Adak, Alaska",
+    "time": 1790974315970,
+    "updated": 1792605708344,
+    "tz": null,
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026tnrtfq",
+    "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=aka2026tnrtfq&format=geojson",
+    "felt": null,
+    "cdi": null,
+    "mmi": null,
+    "alert": null,
+    "status": "reviewed",
+    "tsunami": 0,
+    "sig": 96,
+    "net": "ak",
+    "code": "a2026tnrtfq",
+    "ids": ",aka2026tnrtfq,",
+    "sources": ",ak,",
+    "types": ",origin,phase-data,",
+    "nst": 13,
+    "dmin": 0.6,
+    "rms": 0.5,
+    "gap": 286,
+    "magType": "ml",
+    "type": "earthquake",
+    "title": "M 2.5 - 75 km SE of Adak, Alaska"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -176.014,
+     51.318,
+     4.8
+    ]
+   },
+   "id": "aka2026tnrtfq"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "mag": 5,
+    "place": "162 km SSE of Vilyuchinsk, Russia",
+    "time": 1790974455325,
+    "updated": 1794411027040,
+    "tz": null,
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000tz8l",
+    "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000tz8l&format=geojson",
+    "felt": null,
+    "cdi": null,
+    "mmi": null,
+    "alert": null,
+    "status": "reviewed",
+    "tsunami": 0,
+    "sig": 385,
+    "net": "us",
+    "code": "6000tz8l",
+    "ids": ",us6000tz8l,",
+    "sources": ",us,",
+    "types": ",origin,phase-data,",
+    "nst": 106,
+    "dmin": 1.473,
+    "rms": 0.49,
+    "gap": 88,
+    "magType": "mb",
+    "type": "earthquake",
+    "title": "M 5.0 - 162 km SSE of Vilyuchinsk, Russia"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     159.6732,
+     51.6927,
+     30.312
+    ]
+   },
+   "id": "us6000tz8l"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "mag": 4.4,
+    "place": "105 km SE of Vilyuchinsk, Russia",
+    "time": 1790975097282,
+    "updated": 1794631107040,
+    "tz": null,
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000tz8q",
+    "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000tz8q&format=geojson",
+    "felt": null,
+    "cdi": null,
+    "mmi": null,
+    "alert": null,
+    "status": "reviewed",
+    "tsunami": 0,
+    "sig": 298,
+    "net": "us",
+    "code": "6000tz8q",
+    "ids": ",us6000tz8q,",
+    "sources": ",us,",
+    "types": ",origin,phase-data,",
+    "nst": 33,
+    "dmin": 0.934,
+    "rms": 0.95,
+    "gap": 140,
+    "magType": "mb",
+    "type": "earthquake",
+    "title": "M 4.4 - 105 km SE of Vilyuchinsk, Russia"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     159.4773,
+     52.2387,
+     71.108
+    ]
+   },
+   "id": "us6000tz8q"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "mag": 4.6,
+    "place": "140 km SSE of Vilyuchinsk, Russia",
+    "time": 1790975648683,
+    "updated": 1794629424040,
+    "tz": null,
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000tz8s",
+    "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000tz8s&format=geojson",
+    "felt": null,
+    "cdi": null,
+    "mmi": null,
+    "alert": null,
+    "status": "reviewed",
+    "tsunami": 0,
+    "sig": 326,
+    "net": "us",
+    "code": "6000tz8s",
+    "ids": ",us6000tz8s,",
+    "sources": ",us,",
+    "types": ",origin,phase-data,",
+    "nst": 56,
+    "dmin": 19.002,
+    "rms": 0.72,
+    "gap": 163,
+    "magType": "mb",
+    "type": "earthquake",
+    "title": "M 4.6 - 140 km SSE of Vilyuchinsk, Russia"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     159.5002,
+     51.8631,
+     56.815
+    ]
+   },
+   "id": "us6000tz8s"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "mag": 4.2,
+    "place": "182 km ESE of Ozernovskiy, Russia",
+    "time": 1790978377342,
+    "updated": 1794628476040,
+    "tz": null,
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000u17n",
+    "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000u17n&format=geojson",
+    "felt": null,
+    "cdi": null,
+    "mmi": null,
+    "alert": null,
+    "status": "reviewed",
+    "tsunami": 0,
+    "sig": 271,
+    "net": "us",
+    "code": "6000u17n",
+    "ids": ",us6000u17n,",
+    "sources": ",us,",
+    "types": ",origin,phase-data,",
+    "nst": 18,
+    "dmin": 1.871,
+    "rms": 0.92,
+    "gap": 162,
+    "magType": "mb",
+    "type": "earthquake",
+    "title": "M 4.2 - 182 km ESE of Ozernovskiy, Russia"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     159.0613,
+     51.1726,
+     10
+    ]
+   },
+   "id": "us6000u17n"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "mag": 4.1,
+    "place": "66 km S of Acajutla, El Salvador",
+    "time": 1790979294630,
+    "updated": 1792463310040,
+    "tz": null,
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000u17p",
+    "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000u17p&format=geojson",
+    "felt": null,
+    "cdi": null,
+    "mmi": null,
+    "alert": null,
+    "status": "reviewed",
+    "tsunami": 0,
+    "sig": 259,
+    "net": "us",
+    "code": "6000u17p",
+    "ids": ",us6000u17p,",
+    "sources": ",us,",
+    "types": ",origin,phase-data,",
+    "nst": 18,
+    "dmin": 0.803,
+    "rms": 0.76,
+    "gap": 180,
+    "magType": "mb",
+    "type": "earthquake",
+    "title": "M 4.1 - 66 km S of Acajutla, El Salvador"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -89.9385,
+     13.0035,
+     33.951
+    ]
+   },
+   "id": "us6000u17p"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "mag": 2.5,
+    "place": "64 km SE of Adak, Alaska",
+    "time": 1790980352898,
+    "updated": 1792899160040,
+    "tz": null,
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000u3wg",
+    "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000u3wg&format=geojson",
+    "felt": null,
+    "cdi": null,
+    "mmi": null,
+    "alert": null,
+    "status": "reviewed",
+    "tsunami": 0,
+    "sig": 96,
+    "net": "us",
+    "code": "6000u3wg",
+    "ids": ",aka2026tnvcko,us6000u3wg,",
+    "sources": ",ak,us,",
+    "types": ",origin,phase-data,",
+    "nst": 14,
+    "dmin": 0.502,
+    "rms": 0.5,
+    "gap": 235,
+    "magType": "ml",
+    "type": "earthquake",
+    "title": "M 2.5 - 64 km SE of Adak, Alaska"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -176.0992,
+     51.398,
+     35
+    ]
+   },
+   "id": "us6000u3wg"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "mag": 4.6,
+    "place": "southern East Pacific Rise",
+    "time": 1790980734411,
+    "updated": 1794627340040,
+    "tz": null,
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000tzit",
+    "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000tzit&format=geojson",
+    "felt": null,
+    "cdi": null,
+    "mmi": null,
+    "alert": null,
+    "status": "reviewed",
+    "tsunami": 0,
+    "sig": 326,
+    "net": "us",
+    "code": "6000tzit",
+    "ids": ",us6000tzit,",
+    "sources": ",us,",
+    "types": ",origin,phase-data,",
+    "nst": 25,
+    "dmin": 33.265,
+    "rms": 0.44,
+    "gap": 106,
+    "magType": "mb",
+    "type": "earthquake",
+    "title": "M 4.6 - southern East Pacific Rise"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -116.6909,
+     -49.4306,
+     10
+    ]
+   },
+   "id": "us6000tzit"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "mag": 4.4,
+    "place": "145 km E of Ozernovskiy, Russia",
+    "time": 1790982611518,
+    "updated": 1792977292040,
+    "tz": null,
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000u17r",
+    "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000u17r&format=geojson",
+    "felt": null,
+    "cdi": null,
+    "mmi": null,
+    "alert": null,
+    "status": "reviewed",
+    "tsunami": 0,
+    "sig": 298,
+    "net": "us",
+    "code": "6000u17r",
+    "ids": ",us6000u17r,",
+    "sources": ",us,",
+    "types": ",origin,phase-data,",
+    "nst": 17,
+    "dmin": 1.564,
+    "rms": 0.88,
+    "gap": 147,
+    "magType": "mb",
+    "type": "earthquake",
+    "title": "M 4.4 - 145 km E of Ozernovskiy, Russia"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     158.5876,
+     51.4628,
+     35
+    ]
+   },
+   "id": "us6000u17r"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "mag": 4.7,
+    "place": "167 km SSE of Vilyuchinsk, Russia",
+    "time": 1790985249527,
+    "updated": 1792978063040,
+    "tz": null,
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000tz9s",
+    "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000tz9s&format=geojson",
+    "felt": null,
+    "cdi": null,
+    "mmi": null,
+    "alert": null,
+    "status": "reviewed",
+    "tsunami": 0,
+    "sig": 340,
+    "net": "us",
+    "code": "6000tz9s",
+    "ids": ",us6000tz9s,",
+    "sources": ",us,",
+    "types": ",origin,phase-data,",
+    "nst": 66,
+    "dmin": 1.535,
+    "rms": 1.14,
+    "gap": 132,
+    "magType": "mb",
+    "type": "earthquake",
+    "title": "M 4.7 - 167 km SSE of Vilyuchinsk, Russia"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     159.4981,
+     51.5816,
+     10
+    ]
+   },
+   "id": "us6000tz9s"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "mag": 4.6,
+    "place": "177 km SSE of Vilyuchinsk, Russia",
+    "time": 1790985566727,
+    "updated": 1792979756040,
+    "tz": null,
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000tz9t",
+    "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000tz9t&format=geojson",
+    "felt": null,
+    "cdi": null,
+    "mmi": null,
+    "alert": null,
+    "status": "reviewed",
+    "tsunami": 0,
+    "sig": 326,
+    "net": "us",
+    "code": "6000tz9t",
+    "ids": ",us6000tz9t,",
+    "sources": ",us,",
+    "types": ",origin,phase-data,",
+    "nst": 71,
+    "dmin": 1.606,
+    "rms": 0.75,
+    "gap": 138,
+    "magType": "mb",
+    "type": "earthquake",
+    "title": "M 4.6 - 177 km SSE of Vilyuchinsk, Russia"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     159.7381,
+     51.5657,
+     10
+    ]
+   },
+   "id": "us6000tz9t"
+  }
+ ],
+ "bbox": [
+  -178.596,
+  -49.4306,
+  0.3,
+  179.9668,
+  63.286,
+  575.648
+ ]
+}

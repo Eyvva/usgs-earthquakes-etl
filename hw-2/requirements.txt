@@ -1,0 +1,5 @@
+# Устанавливается в /opt/dbt-venv внутри образа Airflow (см. Dockerfile).
+# Сам Airflow, apache-airflow-providers-postgres, requests и psycopg2
+# уже входят в базовый образ apache/airflow:2.10.5-python3.12.
+dbt-core==1.9.4
+dbt-postgres==1.9.0
